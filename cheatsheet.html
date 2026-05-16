@@ -1,0 +1,287 @@
+        <!doctype html>
+        <html lang="ru">
+        <head>
+          <meta charset="utf-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1">
+          <title>Шпаргалка по информатике без картинок</title>
+          <meta name="description" content="Подготовка к ЕГЭ и ОГЭ по информатике: Python, теория, задачи, варианты, словарь.">
+          <link rel="stylesheet" href="styles.css">
+          <script defer src="app.js"></script>
+        </head>
+        <body>
+          <header class="topbar" aria-label="Основное меню">
+            <a class="brand" href="index.html"><span class="brand-mark">И</span><span class="brand-text">Информатика 2026</span></a>
+            <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Закрепить меню"><span></span><span></span><span></span></button>
+            <nav><a class="" href="ege.html"><span class="nav-dot"></span><span class="nav-text">ЕГЭ</span></a><a class="" href="oge.html"><span class="nav-dot"></span><span class="nav-text">ОГЭ</span></a><a class="" href="glossary.html"><span class="nav-dot"></span><span class="nav-text">Словарь</span></a><a class="" href="python.html"><span class="nav-dot"></span><span class="nav-text">Питон</span></a></nav>
+          </header>
+          <main>
+            <section class="hero">
+              <div>
+                <span class="eyebrow">ЕГЭ + ОГЭ • обновлено 11 мая 2026</span>
+                <h1>Шпаргалка по информатике без картинок</h1>
+                <p>Переработка PDF в текстовый формат: кратко, исправлено, с рабочими Python-шаблонами.</p>
+              </div>
+              <div class="search-panel" role="search">
+                <label class="search">
+                  <span>Поиск по сайту</span>
+                  <input type="search" data-search-input placeholder="Например: ЕГЭ 24, СЧЁТЕСЛИ, Фано, список, ОГЭ 16">
+                </label>
+                <div class="search-tools" aria-label="Быстрые запросы">
+                  <button type="button" data-search-chip="егэ 24 строки">ЕГЭ 24</button>
+                  <button type="button" data-search-chip="егэ 27 остатки">ЕГЭ 27</button>
+                  <button type="button" data-search-chip="огэ excel таблицы">ОГЭ Excel</button>
+                  <button type="button" data-search-chip="питон список">списки</button>
+                  <button type="button" data-search-clear>очистить</button>
+                </div>
+                <div class="search-status" data-search-status>Введите запрос или нажмите быстрый тег.</div>
+              </div>
+            </section>
+            <section class="panel" data-search="шпаргалка pdf виктория ланская без картинок python егэ"><div class="section-head"><span>PDF</span><h2>Шпаргалка без картинок</h2></div><p>Эта страница сделана по PDF-шпаргалке: исходные изображения и страницы не вставлены, материал переписан текстом и приведён к нормальному виду для сайта.</p><p>Я сохранил логику шпаргалки по номерам заданий, но поправил Python-код: убрал случайные пробелы в командах, добавил `with open`, `strict=False` для IP, `lru_cache` для рекурсии и более быстрые переменные вместо повторного `sum()` в цикле.</p><div class="card-grid"><a class="card" href="#cheat-basic" data-search="Логика и Python-база Операторы, списки, строки, двоичная запись и комбинаторика. №2, 5, 8"><span>№2, 5, 8</span><h3>Логика и Python-база</h3><p>Операторы, списки, строки, двоичная запись и комбинаторика.</p></a><a class="card" href="#cheat-middle" data-search="Файлы и таблицы Excel/Calc, строки файла, IP, системы счисления и параметр. №9, 13-15"><span>№9, 13-15</span><h3>Файлы и таблицы</h3><p>Excel/Calc, строки файла, IP, системы счисления и параметр.</p></a><a class="card" href="#cheat-code" data-search="Кодовые задачи Рекурсия, 17, 18, игры, 23, 24, 25, 26, 27. №16-27"><span>№16-27</span><h3>Кодовые задачи</h3><p>Рекурсия, 17, 18, игры, 23, 24, 25, 26, 27.</p></a></div></section><section class="panel" id="cheat-basic" data-search="шпаргалка №2 Логика и таблицы истинности python егэ"><div class="section-head"><span>№2</span><h2>Логика и таблицы истинности</h2></div><ul><li>В Python логические операции пишутся как `or`, `and`, `not`.</li><li>Импликацию `A → B` удобно заменять на `(not A) or B`.</li><li>Эквивалентность можно записать как `A == B`; неравенство как `A != B`.</li></ul><pre class="code-panel"><code data-highlight>from itertools import product
+
+print(&quot;x y z w&quot;)
+for x, y, z, w in product([0, 1], repeat=4):
+    f = ((not x) or y) and (z == w)
+    if f:
+        print(x, y, z, w)</code></pre></section><section class="panel" data-search="шпаргалка База Списки и строки python егэ"><div class="section-head"><span>База</span><h2>Списки и строки</h2></div><ul><li>Список нужен для чисел и наборов значений: `append`, `len`, `max`, `min`, `sum`, `sort`, `count`.</li><li>Строка нужна для задач 24 и простого анализа символов: `count`, `split`, `replace`, `join`, проверка `in`.</li><li>В исходной шпаргалке команды были полезные, но лучше сразу писать без лишних пробелов внутри имён функций.</li></ul><pre class="code-panel"><code data-highlight>a = []
+a.append(10)
+a.append(25)
+print(len(a), max(a), min(a), sum(a), a.count(10))
+
+s = &quot;ABACABA&quot;
+print(len(s), s.count(&quot;A&quot;), &quot;BAC&quot; in s)
+parts = s.split(&quot;C&quot;)
+print(parts)
+print(&quot;-&quot;.join(parts))
+print(s.replace(&quot;A&quot;, &quot;X&quot;, 1))</code></pre></section><section class="panel" data-search="шпаргалка №5 Алгоритм с двоичной записью python егэ"><div class="section-head"><span>№5</span><h2>Алгоритм с двоичной записью</h2></div><ul><li>Почти всегда пишем отдельную функцию `task(n)` и перебираем исходные числа.</li><li>Двоичная запись без префикса получается через `bin(n)[2:]`.</li><li>После построения новой записи переводим обратно: `int(binary_string, 2)`.</li></ul><pre class="code-panel"><code data-highlight>def task(n):
+    binary = bin(n)[2:]
+    binary += binary[-1]
+    binary += str(sum(map(int, binary)) % 2)
+    return int(binary, 2)
+
+for n in range(1, 1000):
+    result = task(n)
+    if result &gt; 97:
+        print(n, result)
+        break</code></pre></section><section class="panel" data-search="шпаргалка №6 Черепаха без картинок python егэ"><div class="section-head"><span>№6</span><h2>Черепаха без картинок</h2></div><ul><li>В сайт не вставлены изображения из PDF, но сама идея задачи оставлена.</li><li>Если нужно количество точек внутри фигуры, код с `turtle` лучше держать как отдельный инструмент проверки.</li><li>Для экзамена важнее понимать масштаб `k` и аккуратно проверять граничные точки.</li></ul><pre class="code-panel"><code data-highlight>import turtle
+
+t = turtle.Pen()
+t.speed(0)
+k = 30
+
+t.left(90)
+for _ in range(3):
+    t.forward(111 * k)
+    t.right(120)
+
+canvas = turtle.getcanvas()
+count = 0
+for x in range(-200 * k, 200 * k, k):
+    for y in range(-200 * k, 200 * k, k):
+        if canvas.find_overlapping(x, y, x, y):
+            count += 1
+
+print(count)
+turtle.done()</code></pre></section><section class="panel" data-search="шпаргалка №8 Комбинаторика через itertools python егэ"><div class="section-head"><span>№8</span><h2>Комбинаторика через itertools</h2></div><ul><li>`product` используется, когда повторы разрешены.</li><li>`permutations` используется, когда повторов быть не должно.</li><li>После генерации слова удобно склеивать через `''.join(tuple_value)`.</li></ul><pre class="code-panel"><code data-highlight>from itertools import product, permutations
+
+count = 0
+for word in product(&quot;ШКОЛА&quot;, repeat=3):
+    word = &quot;&quot;.join(word)
+    if word.count(&quot;К&quot;) == 1:
+        count += 1
+print(count)
+
+count = 0
+for word in permutations(&quot;ШКОЛА&quot;, r=3):
+    word = &quot;&quot;.join(word)
+    if word.count(&quot;К&quot;) == 1:
+        count += 1
+print(count)</code></pre></section><section class="panel" data-search="шпаргалка Excel Формулы для таблиц python егэ"><div class="section-head"><span>Excel</span><h2>Формулы для таблиц</h2></div><ul><li>В русской локали часто используются `ЕСЛИ`, `ОСТАТ`, `МАКС`, `МИН`, `СРЗНАЧ`, `СУММ`, `НАИБОЛЬШИЙ`.</li><li>В LibreOffice разделитель аргументов обычно `;`, а диапазон пишется через `:`.</li><li>Для 2026 года важно уметь работать с `.ods`, а не только с Excel.</li></ul><pre class="code-panel"><code data-highlight>=ЕСЛИ(A1&lt;A2; A1+1; 0)
+=ОСТАТ(L8; 2)
+=МАКС(B2:D8)
+=МИН(B2:D8)
+=СРЗНАЧ(B2:D8)
+=СУММ(B2:D8)
+=НАИБОЛЬШИЙ(B2:D8; 3)</code></pre></section><section class="panel" id="cheat-middle" data-search="шпаргалка №9 Строки файла с наборами чисел python егэ"><div class="section-head"><span>№9</span><h2>Строки файла с наборами чисел</h2></div><ul><li>Типовой приём: прочитать строку, превратить её в список чисел, отсортировать.</li><li>Повторяющиеся и неповторяющиеся значения удобно разделять списковыми включениями.</li><li>Если нужно проверять разные условия, сначала назови их переменными, чтобы код читался.</li></ul><pre class="code-panel"><code data-highlight>count = 0
+
+with open(&quot;9.txt&quot;) as f:
+    for line in f:
+        nums = sorted(map(int, line.split()))
+        repeated = [x for x in nums if nums.count(x) &gt; 1]
+        unique = [x for x in nums if nums.count(x) == 1]
+
+        one_number_repeated_twice = len(repeated) == 2 and len(set(repeated)) == 1
+        repeated_are_odd = all(x % 2 != 0 for x in repeated)
+        unique_are_even = all(x % 2 == 0 for x in unique)
+
+        if one_number_repeated_twice and repeated_are_odd and unique_are_even:
+            count += 1
+
+print(count)</code></pre></section><section class="panel" data-search="шпаргалка №13 IP-адреса и маски python егэ"><div class="section-head"><span>№13</span><h2>IP-адреса и маски</h2></div><ul><li>Модуль `ipaddress` сильно сокращает ошибки в сетевых задачах.</li><li>Для адреса, который не является адресом сети, нужно указывать `strict=False`.</li><li>Адреса можно перебирать как обычную последовательность.</li></ul><pre class="code-panel"><code data-highlight>from ipaddress import ip_network
+
+net = ip_network(&quot;167.128.120.83/255.255.255.224&quot;, strict=False)
+
+print(net.network_address)
+print(net.broadcast_address)
+print(net[-2])
+
+count = 0
+for ip in net:
+    bits = bin(int(ip))[2:].zfill(32)
+    left = bits[:16].count(&quot;1&quot;)
+    right = bits[16:].count(&quot;1&quot;)
+    if right &gt; left * 2:
+        count += 1
+
+print(count)</code></pre></section><section class="panel" data-search="шпаргалка №14 Системы счисления через Python python егэ"><div class="section-head"><span>№14</span><h2>Системы счисления через Python</h2></div><ul><li>Большие выражения проще считать в Python, но нужно помнить про целочисленные степени: `**`.</li><li>После вычисления часто нужно посчитать цифры в записи числа по основанию.</li><li>Для оснований до 10 можно писать свою функцию перевода.</li></ul><pre class="code-panel"><code data-highlight>def to_base(n, base):
+    digits = []
+    while n:
+        digits.append(str(n % base))
+        n //= base
+    return &quot;&quot;.join(reversed(digits)) or &quot;0&quot;
+
+value = 3 * 5103**2020 + 3 * 729**2021 - 2 * 243**2022
+s = to_base(value, 9)
+print(s.count(&quot;0&quot;))</code></pre></section><section class="panel" data-search="шпаргалка №15 Параметр A и делимость python егэ"><div class="section-head"><span>№15</span><h2>Параметр A и делимость</h2></div><ul><li>Функцию делимости удобно оформить отдельно: `divides(x, a)`.</li><li>Перебираем A, затем проверяем все x из нужного диапазона.</li><li>Если нашёлся x, который ломает условие, останавливаем проверку текущего A.</li></ul><pre class="code-panel"><code data-highlight>def divides(x, a):
+    return x % a == 0
+
+for a in range(1, 1000):
+    ok = True
+    for x in range(1, 1000):
+        condition = (divides(x, a) &lt;= (divides(x, 6) or not divides(x, 9)))
+        if not condition:
+            ok = False
+            break
+    if ok:
+        print(a)
+        break</code></pre></section><section class="panel" id="cheat-code" data-search="шпаргалка №16 Рекурсия, списки и кэш python егэ"><div class="section-head"><span>№16</span><h2>Рекурсия, списки и кэш</h2></div><ul><li>Если рекурсия очень глубокая, поднимаем лимит через `sys.setrecursionlimit`.</li><li>Если значения повторяются, используем `@lru_cache(None)`.</li><li>Если формула идёт только от предыдущих значений, иногда проще сделать список.</li></ul><pre class="code-panel"><code data-highlight>from functools import lru_cache
+import sys
+
+sys.setrecursionlimit(100000)
+
+@lru_cache(None)
+def f(n):
+    if n &lt; 6:
+        return n
+    return f(n - 2) / 3 + 6 * n
+
+for i in range(1, 2500):
+    f(i)
+
+print((f(2234) + 3 * f(2232)) // f(2230))</code></pre></section><section class="panel" data-search="шпаргалка №17 Пары и тройки в файле python егэ"><div class="section-head"><span>№17</span><h2>Пары и тройки в файле</h2></div><ul><li>Главная схема: прочитать числа, пройти окном длины 2 или 3, проверить условие.</li><li>Если в условии есть максимум среди чисел с признаком, сначала вычисляем его отдельно.</li><li>Для количества цифр у отрицательных чисел используй `len(str(abs(x)))`.</li></ul><pre class="code-panel"><code data-highlight>data = [int(x) for x in open(&quot;17.txt&quot;)]
+max_13 = max(x for x in data if abs(x) % 100 == 13)
+results = []
+
+for i in range(len(data) - 2):
+    triple = data[i:i + 3]
+    five_digit_count = sum(1 for x in triple if len(str(abs(x))) == 5)
+
+    if five_digit_count == 2 and sum(triple) &lt;= max_13:
+        results.append(sum(triple))
+
+print(len(results), max(results))</code></pre></section><section class="panel" data-search="шпаргалка №18 Робот и динамическое программирование python егэ"><div class="section-head"><span>№18</span><h2>Робот и динамическое программирование</h2></div><ul><li>Если робот идёт только вправо и вниз, таблицу можно заполнять от старта к финишу.</li><li>Для максимальной суммы берём `max`, для минимальной суммы берём `min`.</li><li>Клетки-стены нужно исключать из переходов.</li></ul><pre class="code-panel"><code data-highlight>grid = [
+    [3, 4, 1],
+    [2, 8, 5],
+    [7, 1, 6],
+]
+
+rows = len(grid)
+cols = len(grid[0])
+dp = [[-10**18] * cols for _ in range(rows)]
+dp[0][0] = grid[0][0]
+
+for r in range(rows):
+    for c in range(cols):
+        if r == 0 and c == 0:
+            continue
+        best = -10**18
+        if r &gt; 0:
+            best = max(best, dp[r - 1][c])
+        if c &gt; 0:
+            best = max(best, dp[r][c - 1])
+        dp[r][c] = best + grid[r][c]
+
+print(dp[-1][-1])</code></pre></section><section class="panel" data-search="шпаргалка №19-21 Игры двух игроков python егэ"><div class="section-head"><span>№19-21</span><h2>Игры двух игроков</h2></div><ul><li>В PDF был шаблон через номер хода; для подготовки чаще удобнее функция `game(position)`.</li><li>Положительное значение означает выигрыш текущего игрока, отрицательное — проигрыш.</li><li>Меняя условие отбора `game(s) == 1`, `2`, `-1`, можно получать ответы для разных пунктов.</li></ul><pre class="code-panel"><code data-highlight>from functools import lru_cache
+
+@lru_cache(None)
+def game(s):
+    if s &gt;= 65:
+        return 0
+
+    moves = [game(s + 1), game(s * 2)]
+    losing = [move for move in moves if move &lt;= 0]
+
+    if losing:
+        return -max(losing) + 1
+    return -max(moves)
+
+print([s for s in range(1, 65) if game(s) == 2])</code></pre></section><section class="panel" data-search="шпаргалка №23 Исполнитель и количество программ python егэ"><div class="section-head"><span>№23</span><h2>Исполнитель и количество программ</h2></div><ul><li>Это классическая рекурсия по числам: если ушли за границу, возвращаем 0.</li><li>Если пришли в цель, возвращаем 1.</li><li>Если нужно пройти через обязательную точку, перемножаем количество путей до неё и после неё.</li></ul><pre class="code-panel"><code data-highlight>def rec(start, end):
+    if start &gt; end or start == 6:
+        return 0
+    if start == end:
+        return 1
+    return rec(start + 2, end) + rec(start * 2, end)
+
+print(rec(2, 20))</code></pre></section><section class="panel" data-search="шпаргалка №24 Строки и длинные фрагменты python егэ"><div class="section-head"><span>№24</span><h2>Строки и длинные фрагменты</h2></div><ul><li>Для задач на максимальную длину сначала ищем запрещённый или нужный паттерн.</li><li>Иногда хватает `replace` и `split`, но для сложных ограничений лучше писать скользящее окно.</li><li>После `split` не забывай, что удалённый разделитель тоже мог входить в ответ частично.</li></ul><pre class="code-panel"><code data-highlight>s = open(&quot;24.txt&quot;).read().strip()
+
+# Самая длинная подстрока без YZXZ
+parts = s.split(&quot;YZXZ&quot;)
+print(len(max(parts, key=len)) + 3)
+
+# Минимальная подстрока, содержащая 310 букв K
+positions = [i for i, ch in enumerate(s) if ch == &quot;K&quot;]
+best = 10**18
+for i in range(309, len(positions)):
+    best = min(best, positions[i] - positions[i - 309] + 1)
+print(best)</code></pre></section><section class="panel" data-search="шпаргалка №25 Маски чисел python егэ"><div class="section-head"><span>№25</span><h2>Маски чисел</h2></div><ul><li>`*` означает любое количество цифр, `?` означает ровно одну цифру.</li><li>Перебирать лучше сразу с шагом делителя, если число должно быть кратно.</li><li>Для больших границ следи, чтобы перебор не был лишним.</li></ul><pre class="code-panel"><code data-highlight>from fnmatch import fnmatch
+
+for x in range(42, 10**6 + 1, 42):
+    if fnmatch(str(x), &quot;123*5&quot;):
+        print(x, x // 42)
+
+for x in range(42, 10**9 + 1, 42):
+    if fnmatch(str(x), &quot;12345?7?8&quot;):
+        print(x, x // 42)</code></pre></section><section class="panel" data-search="шпаргалка №26 Сортировка и жадные задачи python егэ"><div class="section-head"><span>№26</span><h2>Сортировка и жадные задачи</h2></div><ul><li>В исходном варианте часто используется `sum(b)` внутри цикла; это работает, но медленнее. Лучше хранить текущую сумму отдельно.</li><li>Для архивов берём максимум количества маленьких файлов, затем пробуем заменить последний выбранный файл на более крупный.</li><li>Для коробок, мест, скидок и лент сначала надо понять ключ сортировки.</li></ul><pre class="code-panel"><code data-highlight>with open(&quot;26.txt&quot;) as f:
+    capacity, n = map(int, f.readline().split())
+    files = sorted(int(line) for line in f)
+
+chosen = []
+total = 0
+i = 0
+
+while i &lt; n and total + files[i] &lt;= capacity:
+    total += files[i]
+    chosen.append(files[i])
+    i += 1
+
+for j in range(i, n):
+    if total - chosen[-1] + files[j] &lt;= capacity:
+        total = total - chosen[-1] + files[j]
+        chosen[-1] = files[j]
+
+print(len(chosen), chosen[-1])</code></pre></section><section class="panel" data-search="шпаргалка №27 Большие данные и оптимизация python егэ"><div class="section-head"><span>№27</span><h2>Большие данные и оптимизация</h2></div><ul><li>Идея PDF с разностным массивом полезна для задач на интервалы и одновременные процессы.</li><li>Для пар с делимостью обычно нужна таблица остатков.</li><li>Для кластеров сначала группируем точки, потом ищем центроид по минимальной сумме расстояний.</li></ul><pre class="code-panel"><code data-highlight># Интервалы: сколько процессов одновременно активно
+diff = [0] * 1442
+
+with open(&quot;27.txt&quot;) as f:
+    n = int(f.readline())
+    for _ in range(n):
+        start, end = map(int, f.readline().split())
+        diff[start] += 1
+        diff[end + 1] -= 1
+
+current = 0
+max_current = 0
+minutes = 0
+
+for value in diff:
+    current += value
+    if current &gt; max_current:
+        max_current = current
+        minutes = 1
+    elif current == max_current:
+        minutes += 1
+
+print(minutes, max_current)</code></pre></section>
+            <div class="empty" data-empty hidden>Ничего не найдено. Попробуй короче: Python, файл, строки, 24, 16, логика.</div>
+          </main>
+        </body>
+        </html>

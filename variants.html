@@ -1,0 +1,159 @@
+        <!doctype html>
+        <html lang="ru">
+        <head>
+          <meta charset="utf-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1">
+          <title>Варианты ЕГЭ и ОГЭ</title>
+          <meta name="description" content="Подготовка к ЕГЭ и ОГЭ по информатике: Python, теория, задачи, варианты, словарь.">
+          <link rel="stylesheet" href="styles.css">
+          <script defer src="app.js"></script>
+        </head>
+        <body>
+          <header class="topbar" aria-label="Основное меню">
+            <a class="brand" href="index.html"><span class="brand-mark">И</span><span class="brand-text">Информатика 2026</span></a>
+            <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Закрепить меню"><span></span><span></span><span></span></button>
+            <nav><a class="" href="ege.html"><span class="nav-dot"></span><span class="nav-text">ЕГЭ</span></a><a class="" href="oge.html"><span class="nav-dot"></span><span class="nav-text">ОГЭ</span></a><a class="" href="glossary.html"><span class="nav-dot"></span><span class="nav-text">Словарь</span></a><a class="" href="python.html"><span class="nav-dot"></span><span class="nav-text">Питон</span></a></nav>
+          </header>
+          <main>
+            <section class="hero">
+              <div>
+                <span class="eyebrow">ЕГЭ + ОГЭ • обновлено 11 мая 2026</span>
+                <h1>Варианты ЕГЭ и ОГЭ</h1>
+                <p>Учебные варианты для контроля и повторения.</p>
+              </div>
+              <div class="search-panel" role="search">
+                <label class="search">
+                  <span>Поиск по сайту</span>
+                  <input type="search" data-search-input placeholder="Например: ЕГЭ 24, СЧЁТЕСЛИ, Фано, список, ОГЭ 16">
+                </label>
+                <div class="search-tools" aria-label="Быстрые запросы">
+                  <button type="button" data-search-chip="егэ 24 строки">ЕГЭ 24</button>
+                  <button type="button" data-search-chip="егэ 27 остатки">ЕГЭ 27</button>
+                  <button type="button" data-search-chip="огэ excel таблицы">ОГЭ Excel</button>
+                  <button type="button" data-search-chip="питон список">списки</button>
+                  <button type="button" data-search-clear>очистить</button>
+                </div>
+                <div class="search-status" data-search-status>Введите запрос или нажмите быстрый тег.</div>
+              </div>
+            </section>
+            <section class="panel" data-search="вариант егэ"><div class="section-head"><span>ЕГЭ</span><h2>Тренировочный вариант ЕГЭ</h2></div><p>Небольшой учебный вариант: достаточно, чтобы проверить базу и сразу увидеть слабые места.</p><details class="task" data-search="ЕГЭ вариант Звук Стереозапись длится 60 секунд, частота 44100 Гц, глубина 16 бит. Найдите объём в байтах. Умножить частоту, глубину, два канала и время. Разделить биты на 8.  10584000 байт"><summary><span>ЕГЭ вариант</span><strong>Звук</strong></summary><div class="task-body"><div><h3>Условие</h3><p>Стереозапись длится 60 секунд, частота 44100 Гц, глубина 16 бит. Найдите объём в байтах.</p></div><div><h3>Ход решения</h3><ul><li>Умножить частоту, глубину, два канала и время.</li><li>Разделить биты на 8.</li></ul></div><div class="answer"><span>Ответ</span><strong>10584000 байт</strong></div></div></details><details class="task" data-search="ЕГЭ вариант IP IP 192.168.10.130, маска 255.255.255.192. Найдите адрес сети. Маска /26 даёт шаг 64. 130 попадает в диапазон 128-191.  192.168.10.128"><summary><span>ЕГЭ вариант</span><strong>IP</strong></summary><div class="task-body"><div><h3>Условие</h3><p>IP 192.168.10.130, маска 255.255.255.192. Найдите адрес сети.</p></div><div><h3>Ход решения</h3><ul><li>Маска /26 даёт шаг 64.</li><li>130 попадает в диапазон 128-191.</li></ul></div><div class="answer"><span>Ответ</span><strong>192.168.10.128</strong></div></div></details><details class="task" data-search="ЕГЭ 17 Соседние пары В файле записаны целые числа. Найдите количество соседних пар, где хотя бы одно число делится на 7, и максимальную сумму такой пары. Прочитать все числа в список. Перебирать индексы от 0 до len(data)-2. Проверять пару и обновлять счётчик с максимумом. 
+        data = [int(line) for line in open(&quot;17.txt&quot;)]
+        count = 0
+        best = -10**18
+
+        for i in range(len(data) - 1):
+            x, y = data[i], data[i + 1]
+            if x % 7 == 0 or y % 7 == 0:
+                count += 1
+                best = max(best, x + y)
+
+        print(count, best)
+         Программа выводит два числа: количество пар и максимальную сумму."><summary><span>ЕГЭ 17</span><strong>Соседние пары</strong></summary><div class="task-body"><div><h3>Условие</h3><p>В файле записаны целые числа. Найдите количество соседних пар, где хотя бы одно число делится на 7, и максимальную сумму такой пары.</p></div><div><h3>Ход решения</h3><ul><li>Прочитать все числа в список.</li><li>Перебирать индексы от 0 до len(data)-2.</li><li>Проверять пару и обновлять счётчик с максимумом.</li></ul></div><pre class="code-panel"><code data-highlight>data = [int(line) for line in open(&quot;17.txt&quot;)]
+count = 0
+best = -10**18
+
+for i in range(len(data) - 1):
+    x, y = data[i], data[i + 1]
+    if x % 7 == 0 or y % 7 == 0:
+        count += 1
+        best = max(best, x + y)
+
+print(count, best)</code></pre><div class="answer"><span>Ответ</span><strong>Программа выводит два числа: количество пар и максимальную сумму.</strong></div></div></details><details class="task" data-search="ЕГЭ 24 Строка без двух подряд Q Найдите длину самой длинной подстроки, в которой нет двух подряд идущих символов Q. Держать левую границу допустимого окна. Если встретили QQ, перенести левую границу. На каждом шаге обновлять максимум длины. 
+        s = open(&quot;24.txt&quot;).read().strip()
+        left = 0
+        best = 0
+
+        for right in range(len(s)):
+            if right &gt; 0 and s[right - 1] == &quot;Q&quot; and s[right] == &quot;Q&quot;:
+                left = right
+            best = max(best, right - left + 1)
+
+        print(best)
+         best"><summary><span>ЕГЭ 24</span><strong>Строка без двух подряд Q</strong></summary><div class="task-body"><div><h3>Условие</h3><p>Найдите длину самой длинной подстроки, в которой нет двух подряд идущих символов Q.</p></div><div><h3>Ход решения</h3><ul><li>Держать левую границу допустимого окна.</li><li>Если встретили QQ, перенести левую границу.</li><li>На каждом шаге обновлять максимум длины.</li></ul></div><pre class="code-panel"><code data-highlight>s = open(&quot;24.txt&quot;).read().strip()
+left = 0
+best = 0
+
+for right in range(len(s)):
+    if right &gt; 0 and s[right - 1] == &quot;Q&quot; and s[right] == &quot;Q&quot;:
+        left = right
+    best = max(best, right - left + 1)
+
+print(best)</code></pre><div class="answer"><span>Ответ</span><strong>best</strong></div></div></details><details class="task" data-search="ЕГЭ 25 Числа с четырьмя внутренними делителями В диапазоне [120000; 120300] найдите числа, у которых ровно 4 делителя, не считая 1 и самого числа. Перебирать делители до корня. Добавлять оба делителя пары. Печатать число, если внутренних делителей ровно четыре. 
+        from math import isqrt
+
+        for n in range(120000, 120301):
+            divs = set()
+            for d in range(2, isqrt(n) + 1):
+                if n % d == 0:
+                    divs.add(d)
+                    divs.add(n // d)
+            if len(divs) == 4:
+                print(n, max(divs))
+         Все подходящие числа и максимальный делитель."><summary><span>ЕГЭ 25</span><strong>Числа с четырьмя внутренними делителями</strong></summary><div class="task-body"><div><h3>Условие</h3><p>В диапазоне [120000; 120300] найдите числа, у которых ровно 4 делителя, не считая 1 и самого числа.</p></div><div><h3>Ход решения</h3><ul><li>Перебирать делители до корня.</li><li>Добавлять оба делителя пары.</li><li>Печатать число, если внутренних делителей ровно четыре.</li></ul></div><pre class="code-panel"><code data-highlight>from math import isqrt
+
+for n in range(120000, 120301):
+    divs = set()
+    for d in range(2, isqrt(n) + 1):
+        if n % d == 0:
+            divs.add(d)
+            divs.add(n // d)
+    if len(divs) == 4:
+        print(n, max(divs))</code></pre><div class="answer"><span>Ответ</span><strong>Все подходящие числа и максимальный делитель.</strong></div></div></details></section><section class="panel" id="oge-variant" data-search="вариант огэ"><div class="section-head"><span>ОГЭ</span><h2>Тренировочный вариант ОГЭ</h2></div><p>Учебный вариант с теорией, интернетом, Роботом и Python.</p><details class="task" data-search="ОГЭ вариант Объём текста Текст содержит 140 символов, каждый кодируется 2 байтами. Найдите объём. 140 умножить на 2.  280 байт"><summary><span>ОГЭ вариант</span><strong>Объём текста</strong></summary><div class="task-body"><div><h3>Условие</h3><p>Текст содержит 140 символов, каждый кодируется 2 байтами. Найдите объём.</p></div><div><h3>Ход решения</h3><ul><li>140 умножить на 2.</li></ul></div><div class="answer"><span>Ответ</span><strong>280 байт</strong></div></div></details><details class="task" data-search="ОГЭ вариант URL Составьте адрес из частей: https, school.ru, /oge/info.html. Протокол, затем домен, затем путь.  https://school.ru/oge/info.html"><summary><span>ОГЭ вариант</span><strong>URL</strong></summary><div class="task-body"><div><h3>Условие</h3><p>Составьте адрес из частей: https, school.ru, /oge/info.html.</p></div><div><h3>Ход решения</h3><ul><li>Протокол, затем домен, затем путь.</li></ul></div><div class="answer"><span>Ответ</span><strong>https://school.ru/oge/info.html</strong></div></div></details><details class="task" data-search="ОГЭ 16 Сумма чётных чисел Даны 6 целых чисел. Найдите сумму чётных. Завести переменную total. В цикле читать числа. Если число чётное, прибавлять к total. 
+        total = 0
+        for _ in range(6):
+            x = int(input())
+            if x % 2 == 0:
+                total += x
+        print(total)
+         total"><summary><span>ОГЭ 16</span><strong>Сумма чётных чисел</strong></summary><div class="task-body"><div><h3>Условие</h3><p>Даны 6 целых чисел. Найдите сумму чётных.</p></div><div><h3>Ход решения</h3><ul><li>Завести переменную total.</li><li>В цикле читать числа.</li><li>Если число чётное, прибавлять к total.</li></ul></div><pre class="code-panel"><code data-highlight>total = 0
+for _ in range(6):
+    x = int(input())
+    if x % 2 == 0:
+        total += x
+print(total)</code></pre><div class="answer"><span>Ответ</span><strong>total</strong></div></div></details><details class="task" data-search="ОГЭ 16 Количество положительных Даны 8 чисел. Сколько из них больше нуля? Завести счётчик. Проверять каждое число условием x &gt; 0. Увеличивать счётчик. 
+        count = 0
+        for _ in range(8):
+            x = int(input())
+            if x &gt; 0:
+                count += 1
+        print(count)
+         count"><summary><span>ОГЭ 16</span><strong>Количество положительных</strong></summary><div class="task-body"><div><h3>Условие</h3><p>Даны 8 чисел. Сколько из них больше нуля?</p></div><div><h3>Ход решения</h3><ul><li>Завести счётчик.</li><li>Проверять каждое число условием x > 0.</li><li>Увеличивать счётчик.</li></ul></div><pre class="code-panel"><code data-highlight>count = 0
+for _ in range(8):
+    x = int(input())
+    if x &gt; 0:
+        count += 1
+print(count)</code></pre><div class="answer"><span>Ответ</span><strong>count</strong></div></div></details><details class="task" data-search="ОГЭ 16 Максимум среди кратных 7 Даны 10 чисел. Найдите максимальное из чисел, кратных 7. Использовать best = None. Обновлять best только для чисел x % 7 == 0. Печатать best. 
+        best = None
+        for _ in range(10):
+            x = int(input())
+            if x % 7 == 0:
+                if best is None or x &gt; best:
+                    best = x
+        print(best)
+         best"><summary><span>ОГЭ 16</span><strong>Максимум среди кратных 7</strong></summary><div class="task-body"><div><h3>Условие</h3><p>Даны 10 чисел. Найдите максимальное из чисел, кратных 7.</p></div><div><h3>Ход решения</h3><ul><li>Использовать best = None.</li><li>Обновлять best только для чисел x % 7 == 0.</li><li>Печатать best.</li></ul></div><pre class="code-panel"><code data-highlight>best = None
+for _ in range(10):
+    x = int(input())
+    if x % 7 == 0:
+        if best is None or x &gt; best:
+            best = x
+print(best)</code></pre><div class="answer"><span>Ответ</span><strong>best</strong></div></div></details><details class="task" data-search="ОГЭ 15 Маршрут Робота Робот должен пройти вправо, вниз, вниз, вправо. Запишите алгоритм. Перевести маршрут в команды. Не добавлять лишние действия. Записать команды в правильном порядке. 
+        использовать Робот
+        алг
+        нач
+            вправо
+            вниз
+            вниз
+            вправо
+        кон
+         вправо, вниз, вниз, вправо"><summary><span>ОГЭ 15</span><strong>Маршрут Робота</strong></summary><div class="task-body"><div><h3>Условие</h3><p>Робот должен пройти вправо, вниз, вниз, вправо. Запишите алгоритм.</p></div><div><h3>Ход решения</h3><ul><li>Перевести маршрут в команды.</li><li>Не добавлять лишние действия.</li><li>Записать команды в правильном порядке.</li></ul></div><pre class="code-panel"><code data-highlight>использовать Робот
+алг
+нач
+    вправо
+    вниз
+    вниз
+    вправо
+кон</code></pre><div class="answer"><span>Ответ</span><strong>вправо, вниз, вниз, вправо</strong></div></div></details></section>
+            <div class="empty" data-empty hidden>Ничего не найдено. Попробуй короче: Python, файл, строки, 24, 16, логика.</div>
+          </main>
+        </body>
+        </html>

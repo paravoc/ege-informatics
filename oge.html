@@ -1,0 +1,457 @@
+        <!doctype html>
+        <html lang="ru">
+        <head>
+          <meta charset="utf-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1">
+          <title>ОГЭ по информатике</title>
+          <meta name="description" content="Подготовка к ЕГЭ и ОГЭ по информатике: Python, теория, задачи, варианты, словарь.">
+          <link rel="stylesheet" href="styles.css">
+          <script defer src="app.js"></script>
+        </head>
+        <body>
+          <header class="topbar" aria-label="Основное меню">
+            <a class="brand" href="index.html"><span class="brand-mark">И</span><span class="brand-text">Информатика 2026</span></a>
+            <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Закрепить меню"><span></span><span></span><span></span></button>
+            <nav><a class="" href="ege.html"><span class="nav-dot"></span><span class="nav-text">ЕГЭ</span></a><a class="active" href="oge.html"><span class="nav-dot"></span><span class="nav-text">ОГЭ</span></a><a class="" href="glossary.html"><span class="nav-dot"></span><span class="nav-text">Словарь</span></a><a class="" href="python.html"><span class="nav-dot"></span><span class="nav-text">Питон</span></a></nav>
+          </header>
+          <main>
+            <section class="hero">
+              <div>
+                <span class="eyebrow">ЕГЭ + ОГЭ • обновлено 11 мая 2026</span>
+                <h1>ОГЭ по информатике</h1>
+                <p>Теория, практические форматы, Робот и Python для 9 класса.</p>
+              </div>
+              <div class="search-panel" role="search">
+                <label class="search">
+                  <span>Поиск по сайту</span>
+                  <input type="search" data-search-input placeholder="Например: ЕГЭ 24, СЧЁТЕСЛИ, Фано, список, ОГЭ 16">
+                </label>
+                <div class="search-tools" aria-label="Быстрые запросы">
+                  <button type="button" data-search-chip="егэ 24 строки">ЕГЭ 24</button>
+                  <button type="button" data-search-chip="егэ 27 остатки">ЕГЭ 27</button>
+                  <button type="button" data-search-chip="огэ excel таблицы">ОГЭ Excel</button>
+                  <button type="button" data-search-chip="питон список">списки</button>
+                  <button type="button" data-search-clear>очистить</button>
+                </div>
+                <div class="search-status" data-search-status>Введите запрос или нажмите быстрый тег.</div>
+              </div>
+            </section>
+            <section class="panel" data-search="огэ карта темы номера форматы"><div class="section-head"><span>Карта</span><h2>ОГЭ: что закрыть</h2></div><p>ОГЭ проще ЕГЭ по глубине алгоритмов, но требует аккуратности: часть баллов теряется на форматах, маршрутах Робота и коротких программах.</p><div class="chapter-nav" aria-label="Навигация внутри главы"><a href="#oge-theory-from-pdf"><span>материалы</span><strong>Теория из PDF</strong></a><a href="#oge-units"><span>таблицы</span><strong>Единицы и степени</strong></a><a href="#oge-number-systems"><span>переводы</span><strong>Системы счисления</strong></a><a href="#oge-python-lists"><span>код</span><strong>Python через списки</strong></a><a href="#oge-excel-manual"><span>формулы</span><strong>Электронные таблицы</strong></a><a href="#oge-practice"><span>тренажёр</span><strong>Практические задачи</strong></a></div><div class="card-grid"><a class="card" href="variants.html#oge-variant" data-search="Полный вариант ОГЭ Тренировочная сборка задач, чтобы проверить все темы вместе. контроль"><span>контроль</span><h3>Полный вариант ОГЭ</h3><p>Тренировочная сборка задач, чтобы проверить все темы вместе.</p></a><a class="card" href="materials.html" data-search="Архив Downloads Справочник ОГЭ и Python-файлы из папки `informatika` без лишних ссылок. архив"><span>архив</span><h3>Архив Downloads</h3><p>Справочник ОГЭ и Python-файлы из папки `informatika` без лишних ссылок.</p></a></div><div class="table-card-grid"><article class="table-card" data-search="Карта номеров Какие темы закрывает каждый блок ОГЭ."><h3>Карта номеров</h3><p>Какие темы закрывает каждый блок ОГЭ.</p><div class="table-wrap"><table><thead><tr><th>Блок</th><th>Номера</th><th>Что тренировать</th></tr></thead><tbody><tr><td>Теория</td><td>1-4, 9, 10</td><td>Биты, байты, кодирование, логика, схемы, системы счисления.</td></tr><tr><td>Интернет и файлы</td><td>7, 8, 11, 12</td><td>URL, запросы, каталоги, поиск файлов.</td></tr><tr><td>Офисные задания</td><td>13.1, 13.2, 14</td><td>Презентации, документы, таблицы, формулы, диаграммы.</td></tr><tr><td>Алгоритмы</td><td>5, 6, 15, 16</td><td>Исполнители, Робот, короткий Python.</td></tr></tbody></table></div></article><article class="table-card" data-search="Форматы файлов Что сдаётся как презентация, текст, таблица или файл с алгоритмом."><h3>Форматы файлов</h3><p>Что сдаётся как презентация, текст, таблица или файл с алгоритмом.</p><div class="table-wrap"><table><thead><tr><th>Задание</th><th>Формат</th></tr></thead><tbody><tr><td>13.1</td><td>исходник .odt, ответ .odp</td></tr><tr><td>13.2</td><td>ответ .odt</td></tr><tr><td>14</td><td>таблица .ods</td></tr><tr><td>15</td><td>при отсутствии среды Робот решение можно записать в .txt</td></tr></tbody></table></div></article></div></section><details class="panel topic-panel" id="oge-theory-from-pdf" data-search="огэ методичка справочник pdf теория задачи информация логика графы робот url ip"><summary class="topic-summary"><span>PDF</span><strong>Теория и задачи из присланных материалов ОГЭ</strong></summary><div class="topic-body"><p>Материалы из методички и справочника вынесены сюда, чтобы страница ОГЭ не выглядела пустой: теория, способ решения, где нужен Python, и чек-листы для офисных заданий.</p><p>Фотографии и сканы не вставлены. Всё переписано текстом и разбито на раскрывающиеся блоки.</p><details class="task master-task" data-search="ОГЭ 1 Информация и кодирование 8 бит = 1 байт; 1 КБ = 1024 байта; 1 МБ = 1024 КБ; 1 ГБ = 1024 МБ. Главная формула: `I = i * k`, где `I` — объём сообщения, `i` — вес одного символа, `k` — количество символов. Если объём уменьшился на 16 байт, а один символ весит 2 байта, значит удалили 8 символов. 
+        # Сколько символов удалили, если файл стал меньше на 16 байт,
+        # а каждый символ кодируется 16 битами?
+        removed_bytes = 16
+        bytes_per_symbol = 16 // 8
+        print(removed_bytes // bytes_per_symbol)
+        "><summary><span>ОГЭ 1</span><strong>Информация и кодирование</strong></summary><div class="task-body"><div class="why-grid"><article><h3>Что знать</h3><ul><li>8 бит = 1 байт; 1 КБ = 1024 байта; 1 МБ = 1024 КБ; 1 ГБ = 1024 МБ.</li><li>Главная формула: `I = i * k`, где `I` — объём сообщения, `i` — вес одного символа, `k` — количество символов.</li><li>Если объём уменьшился на 16 байт, а один символ весит 2 байта, значит удалили 8 символов.</li></ul></article><article><h3>Как решать</h3><p>Сначала выдели данные из условия, затем выбери формулу или алгоритм. Если есть числа, проверь единицы измерения и основание системы счисления.</p></article><article><h3>Где теряют баллы</h3><p>Чаще всего ошибаются в переводе битов и байтов, в порядке действий логики, в формате имени файла и в ответе не тем числом.</p></article></div><pre class="code-panel"><code data-highlight># Сколько символов удалили, если файл стал меньше на 16 байт,
+# а каждый символ кодируется 16 битами?
+removed_bytes = 16
+bytes_per_symbol = 16 // 8
+print(removed_bytes // bytes_per_symbol)</code></pre></div></details><details class="task master-task" data-search="ОГЭ 3 Алгебра логики `НЕ` меняет значение на противоположное. `И` истинно только когда обе части истинны. `ИЛИ` истинно, когда истинна хотя бы одна часть. Если спрашивают, где выражение ложно, часто проще решить отрицание выражения. 
+        def is_prime(x):
+            if x &lt; 2:
+                return False
+            for d in range(2, int(x**0.5) + 1):
+                if x % d == 0:
+                    return False
+            return True
+
+        answers = []
+        for x in range(1, 100):
+            statement = (not ((x &lt; 54) and is_prime(x))) or (not (x &lt;= 16))
+            if not statement:
+                answers.append(x)
+
+        print(max(answers))
+        "><summary><span>ОГЭ 3</span><strong>Алгебра логики</strong></summary><div class="task-body"><div class="why-grid"><article><h3>Что знать</h3><ul><li>`НЕ` меняет значение на противоположное.</li><li>`И` истинно только когда обе части истинны.</li><li>`ИЛИ` истинно, когда истинна хотя бы одна часть.</li><li>Если спрашивают, где выражение ложно, часто проще решить отрицание выражения.</li></ul></article><article><h3>Как решать</h3><p>Сначала выдели данные из условия, затем выбери формулу или алгоритм. Если есть числа, проверь единицы измерения и основание системы счисления.</p></article><article><h3>Где теряют баллы</h3><p>Чаще всего ошибаются в переводе битов и байтов, в порядке действий логики, в формате имени файла и в ответе не тем числом.</p></article></div><pre class="code-panel"><code data-highlight>def is_prime(x):
+    if x &lt; 2:
+        return False
+    for d in range(2, int(x**0.5) + 1):
+        if x % d == 0:
+            return False
+    return True
+
+answers = []
+for x in range(1, 100):
+    statement = (not ((x &lt; 54) and is_prime(x))) or (not (x &lt;= 16))
+    if not statement:
+        answers.append(x)
+
+print(max(answers))</code></pre></div></details><details class="task master-task" data-search="ОГЭ 4 Кратчайший путь Граф можно решать вручную перебором маршрутов, если вершин мало. Для уверенной проверки подходит алгоритм Дейкстры. В ответе нужен вес кратчайшего пути, а не сам маршрут, если в условии не сказано иначе. 
+        graph = {
+            &quot;A&quot;: {&quot;B&quot;: 3, &quot;C&quot;: 5, &quot;F&quot;: 15},
+            &quot;B&quot;: {&quot;C&quot;: 3},
+            &quot;C&quot;: {&quot;D&quot;: 5, &quot;E&quot;: 2},
+            &quot;D&quot;: {&quot;F&quot;: 3},
+            &quot;E&quot;: {&quot;F&quot;: 7},
+            &quot;F&quot;: {},
+        }
+
+        dist = {&quot;A&quot;: 0}
+        used = set()
+
+        while True:
+            current = None
+            for v in dist:
+                if v not in used and (current is None or dist[v] &lt; dist[current]):
+                    current = v
+            if current is None:
+                break
+            used.add(current)
+            for to, weight in graph[current].items():
+                dist[to] = min(dist.get(to, 10**9), dist[current] + weight)
+
+        print(dist[&quot;F&quot;])
+        "><summary><span>ОГЭ 4</span><strong>Кратчайший путь</strong></summary><div class="task-body"><div class="why-grid"><article><h3>Что знать</h3><ul><li>Граф можно решать вручную перебором маршрутов, если вершин мало.</li><li>Для уверенной проверки подходит алгоритм Дейкстры.</li><li>В ответе нужен вес кратчайшего пути, а не сам маршрут, если в условии не сказано иначе.</li></ul></article><article><h3>Как решать</h3><p>Сначала выдели данные из условия, затем выбери формулу или алгоритм. Если есть числа, проверь единицы измерения и основание системы счисления.</p></article><article><h3>Где теряют баллы</h3><p>Чаще всего ошибаются в переводе битов и байтов, в порядке действий логики, в формате имени файла и в ответе не тем числом.</p></article></div><pre class="code-panel"><code data-highlight>graph = {
+    &quot;A&quot;: {&quot;B&quot;: 3, &quot;C&quot;: 5, &quot;F&quot;: 15},
+    &quot;B&quot;: {&quot;C&quot;: 3},
+    &quot;C&quot;: {&quot;D&quot;: 5, &quot;E&quot;: 2},
+    &quot;D&quot;: {&quot;F&quot;: 3},
+    &quot;E&quot;: {&quot;F&quot;: 7},
+    &quot;F&quot;: {},
+}
+
+dist = {&quot;A&quot;: 0}
+used = set()
+
+while True:
+    current = None
+    for v in dist:
+        if v not in used and (current is None or dist[v] &lt; dist[current]):
+            current = v
+    if current is None:
+        break
+    used.add(current)
+    for to, weight in graph[current].items():
+        dist[to] = min(dist.get(to, 10**9), dist[current] + weight)
+
+print(dist[&quot;F&quot;])</code></pre></div></details><details class="task master-task" data-search="ОГЭ 5-6 Исполнители и анализ программы Для исполнителя удобно идти от начального числа и пробовать команды по условию. Для анализа программы выписываем условие `if` и проверяем каждую пару входных данных. Если есть параметр `A`, сначала считаем, сколько запусков уже дают `YES` без него. 
+        pairs = [(1, 2), (11, 2), (1, 12), (11, 12), (-11, -12), (-11, 12), (-12, 11), (10, 10), (10, 5)]
+        count = 0
+
+        for s, t in pairs:
+            if s &gt; 10 or t &gt; 10:
+                count += 1
+
+        print(count)
+        "><summary><span>ОГЭ 5-6</span><strong>Исполнители и анализ программы</strong></summary><div class="task-body"><div class="why-grid"><article><h3>Что знать</h3><ul><li>Для исполнителя удобно идти от начального числа и пробовать команды по условию.</li><li>Для анализа программы выписываем условие `if` и проверяем каждую пару входных данных.</li><li>Если есть параметр `A`, сначала считаем, сколько запусков уже дают `YES` без него.</li></ul></article><article><h3>Как решать</h3><p>Сначала выдели данные из условия, затем выбери формулу или алгоритм. Если есть числа, проверь единицы измерения и основание системы счисления.</p></article><article><h3>Где теряют баллы</h3><p>Чаще всего ошибаются в переводе битов и байтов, в порядке действий логики, в формате имени файла и в ответе не тем числом.</p></article></div><pre class="code-panel"><code data-highlight>pairs = [(1, 2), (11, 2), (1, 12), (11, 12), (-11, -12), (-11, 12), (-12, 11), (10, 10), (10, 5)]
+count = 0
+
+for s, t in pairs:
+    if s &gt; 10 or t &gt; 10:
+        count += 1
+
+print(count)</code></pre></div></details><details class="task master-task" data-search="ОГЭ 7 Адреса, URL и IP Порядок URL: `протокол://сервер/файл.расширение`. Почтовый адрес пишется как `имя@сервер`. IP состоит из четырёх чисел от 0 до 255, разделённых точками. 
+        parts = {
+            1: &quot;obr.&quot;,
+            2: &quot;/&quot;,
+            3: &quot;org&quot;,
+            4: &quot;://&quot;,
+            5: &quot;doc&quot;,
+            6: &quot;rus.&quot;,
+            7: &quot;https&quot;,
+        }
+
+        order = [7, 4, 1, 3, 2, 6, 5]
+        print(&quot;&quot;.join(parts[i] for i in order))
+        "><summary><span>ОГЭ 7</span><strong>Адреса, URL и IP</strong></summary><div class="task-body"><div class="why-grid"><article><h3>Что знать</h3><ul><li>Порядок URL: `протокол://сервер/файл.расширение`.</li><li>Почтовый адрес пишется как `имя@сервер`.</li><li>IP состоит из четырёх чисел от 0 до 255, разделённых точками.</li></ul></article><article><h3>Как решать</h3><p>Сначала выдели данные из условия, затем выбери формулу или алгоритм. Если есть числа, проверь единицы измерения и основание системы счисления.</p></article><article><h3>Где теряют баллы</h3><p>Чаще всего ошибаются в переводе битов и байтов, в порядке действий логики, в формате имени файла и в ответе не тем числом.</p></article></div><pre class="code-panel"><code data-highlight>parts = {
+    1: &quot;obr.&quot;,
+    2: &quot;/&quot;,
+    3: &quot;org&quot;,
+    4: &quot;://&quot;,
+    5: &quot;doc&quot;,
+    6: &quot;rus.&quot;,
+    7: &quot;https&quot;,
+}
+
+order = [7, 4, 1, 3, 2, 6, 5]
+print(&quot;&quot;.join(parts[i] for i in order))</code></pre></div></details><details class="task master-task" data-search="ОГЭ 8 Поисковые запросы и круги Эйлера `И` сужает множество результатов. `ИЛИ` расширяет множество результатов. Формула для двух множеств: `A + B = A|B + A&amp;B`, значит `A|B = A + B - A&amp;B`. 
+        a = 1200
+        b = 900
+        both = 300
+        either = a + b - both
+        print(either)
+        "><summary><span>ОГЭ 8</span><strong>Поисковые запросы и круги Эйлера</strong></summary><div class="task-body"><div class="why-grid"><article><h3>Что знать</h3><ul><li>`И` сужает множество результатов.</li><li>`ИЛИ` расширяет множество результатов.</li><li>Формула для двух множеств: `A + B = A|B + A&B`, значит `A|B = A + B - A&B`.</li></ul></article><article><h3>Как решать</h3><p>Сначала выдели данные из условия, затем выбери формулу или алгоритм. Если есть числа, проверь единицы измерения и основание системы счисления.</p></article><article><h3>Где теряют баллы</h3><p>Чаще всего ошибаются в переводе битов и байтов, в порядке действий логики, в формате имени файла и в ответе не тем числом.</p></article></div><pre class="code-panel"><code data-highlight>a = 1200
+b = 900
+both = 300
+either = a + b - both
+print(either)</code></pre></div></details><details class="task master-task" data-search="ОГЭ 9 Количество путей в графе В начальной вершине ставим 1. В каждой следующей вершине складываем значения всех вершин, из которых в неё входят стрелки. Если путь должен проходить через конкретную вершину, убираем маршруты, которые её обходят. 
+        ways = {
+            &quot;A&quot;: 1,
+            &quot;B&quot;: 1,
+            &quot;C&quot;: 1,
+            &quot;E&quot;: 2,
+            &quot;D&quot;: 3,
+            &quot;F&quot;: 3,
+        }
+        ways[&quot;G&quot;] = ways[&quot;D&quot;] + ways[&quot;E&quot;] + ways[&quot;F&quot;]
+        print(ways[&quot;G&quot;])
+        "><summary><span>ОГЭ 9</span><strong>Количество путей в графе</strong></summary><div class="task-body"><div class="why-grid"><article><h3>Что знать</h3><ul><li>В начальной вершине ставим 1.</li><li>В каждой следующей вершине складываем значения всех вершин, из которых в неё входят стрелки.</li><li>Если путь должен проходить через конкретную вершину, убираем маршруты, которые её обходят.</li></ul></article><article><h3>Как решать</h3><p>Сначала выдели данные из условия, затем выбери формулу или алгоритм. Если есть числа, проверь единицы измерения и основание системы счисления.</p></article><article><h3>Где теряют баллы</h3><p>Чаще всего ошибаются в переводе битов и байтов, в порядке действий логики, в формате имени файла и в ответе не тем числом.</p></article></div><pre class="code-panel"><code data-highlight>ways = {
+    &quot;A&quot;: 1,
+    &quot;B&quot;: 1,
+    &quot;C&quot;: 1,
+    &quot;E&quot;: 2,
+    &quot;D&quot;: 3,
+    &quot;F&quot;: 3,
+}
+ways[&quot;G&quot;] = ways[&quot;D&quot;] + ways[&quot;E&quot;] + ways[&quot;F&quot;]
+print(ways[&quot;G&quot;])</code></pre></div></details><details class="task master-task" data-search="ОГЭ 10 Системы счисления Чтобы сравнить числа в разных системах, переведи все в десятичную. В Python это делается через `int(строка, основание)`. В ответе основание системы обычно не указывают, если просят десятичное число. 
+        numbers = [
+            int(&quot;23&quot;, 16),
+            int(&quot;32&quot;, 8),
+            int(&quot;11110&quot;, 2),
+        ]
+        print(max(numbers))
+        "><summary><span>ОГЭ 10</span><strong>Системы счисления</strong></summary><div class="task-body"><div class="why-grid"><article><h3>Что знать</h3><ul><li>Чтобы сравнить числа в разных системах, переведи все в десятичную.</li><li>В Python это делается через `int(строка, основание)`.</li><li>В ответе основание системы обычно не указывают, если просят десятичное число.</li></ul></article><article><h3>Как решать</h3><p>Сначала выдели данные из условия, затем выбери формулу или алгоритм. Если есть числа, проверь единицы измерения и основание системы счисления.</p></article><article><h3>Где теряют баллы</h3><p>Чаще всего ошибаются в переводе битов и байтов, в порядке действий логики, в формате имени файла и в ответе не тем числом.</p></article></div><pre class="code-panel"><code data-highlight>numbers = [
+    int(&quot;23&quot;, 16),
+    int(&quot;32&quot;, 8),
+    int(&quot;11110&quot;, 2),
+]
+print(max(numbers))</code></pre></div></details><details class="task master-task" data-search="ОГЭ 11-12 Поиск текста и файловая система Для поиска внутри документа используем `Ctrl+F`. Для маски файла `*.txt` звёздочка означает любое имя, а `.txt` фиксирует расширение. В полном пути ближайшая папка перед именем файла — каталог, в котором лежит файл. 
+        from pathlib import Path
+
+        path = Path(r&quot;D:\2013\Весна\Май\Ландыш.doc&quot;)
+        print(path.name)
+        print(path.parent.name)
+        "><summary><span>ОГЭ 11-12</span><strong>Поиск текста и файловая система</strong></summary><div class="task-body"><div class="why-grid"><article><h3>Что знать</h3><ul><li>Для поиска внутри документа используем `Ctrl+F`.</li><li>Для маски файла `*.txt` звёздочка означает любое имя, а `.txt` фиксирует расширение.</li><li>В полном пути ближайшая папка перед именем файла — каталог, в котором лежит файл.</li></ul></article><article><h3>Как решать</h3><p>Сначала выдели данные из условия, затем выбери формулу или алгоритм. Если есть числа, проверь единицы измерения и основание системы счисления.</p></article><article><h3>Где теряют баллы</h3><p>Чаще всего ошибаются в переводе битов и байтов, в порядке действий логики, в формате имени файла и в ответе не тем числом.</p></article></div><pre class="code-panel"><code data-highlight>from pathlib import Path
+
+path = Path(r&quot;D:\2013\Весна\Май\Ландыш.doc&quot;)
+print(path.name)
+print(path.parent.name)</code></pre></div></details><details class="task master-task" data-search="ОГЭ 13.1-13.2 Презентация и текстовый документ 13.1: ровно три слайда, без анимации, формат 16:9, единый шрифт, объекты по макету. 13.1: титульный слайд, второй слайд с двумя блоками текста и двумя изображениями, третий с тремя блоками и тремя изображениями. 13.2: текстовый документ надо воспроизвести по образцу, включая шрифт, абзацы, таблицу, выравнивание и интервалы. 
+        Чек-лист 13.1:
+        1. Три слайда.
+        2. Нет анимации.
+        3. Есть все заголовки, текстовые блоки и изображения по макету.
+        4. Шрифты: 40, 24, 20 пунктов по роли текста.
+        5. Текст не перекрывает изображения.
+
+        Чек-лист 13.2:
+        1. Шрифт 14 пунктов.
+        2. Отступ первой строки 1 см.
+        3. Основной текст по ширине.
+        4. Таблица выровнена как в образце.
+        "><summary><span>ОГЭ 13.1-13.2</span><strong>Презентация и текстовый документ</strong></summary><div class="task-body"><div class="why-grid"><article><h3>Что знать</h3><ul><li>13.1: ровно три слайда, без анимации, формат 16:9, единый шрифт, объекты по макету.</li><li>13.1: титульный слайд, второй слайд с двумя блоками текста и двумя изображениями, третий с тремя блоками и тремя изображениями.</li><li>13.2: текстовый документ надо воспроизвести по образцу, включая шрифт, абзацы, таблицу, выравнивание и интервалы.</li></ul></article><article><h3>Как решать</h3><p>Сначала выдели данные из условия, затем выбери формулу или алгоритм. Если есть числа, проверь единицы измерения и основание системы счисления.</p></article><article><h3>Где теряют баллы</h3><p>Чаще всего ошибаются в переводе битов и байтов, в порядке действий логики, в формате имени файла и в ответе не тем числом.</p></article></div><pre class="code-panel"><code data-highlight>Чек-лист 13.1:
+1. Три слайда.
+2. Нет анимации.
+3. Есть все заголовки, текстовые блоки и изображения по макету.
+4. Шрифты: 40, 24, 20 пунктов по роли текста.
+5. Текст не перекрывает изображения.
+
+Чек-лист 13.2:
+1. Шрифт 14 пунктов.
+2. Отступ первой строки 1 см.
+3. Основной текст по ширине.
+4. Таблица выровнена как в образце.</code></pre></div></details></div></details><details class="panel topic-panel" id="oge-units" data-search="огэ биты байты килобайты мегабайты гигабайты степени двойки формулы лайфхаки"><summary class="topic-summary"><span>Единицы</span><strong>Биты, байты, килобайты, степени двойки</strong></summary><div class="topic-body"><aside class="callout"><strong>Главное правило</strong><p><mark class="key-phrase">Если идём к более крупной единице, делим. Если идём к более мелкой, умножаем.</mark></p></aside><div class="table-card-grid"><article class="table-card" data-search="Единицы информации Базовая таблица: что такое бит, байт, КБ, МБ и где это встречается."><h3>Единицы информации</h3><p>Базовая таблица: что такое бит, байт, КБ, МБ и где это встречается.</p><div class="table-wrap"><table><thead><tr><th>Единица</th><th>Сколько в меньшей</th><th>Как запомнить</th><th>Где встречается</th></tr></thead><tbody><tr><td>1 байт</td><td>8 бит</td><td>байт — это 8 маленьких битов</td><td>кодировка символов, размер текста</td></tr><tr><td>1 КБ</td><td>1024 байта</td><td>КБ, МБ, ГБ идут через 1024</td><td>файлы, архивы, изображения</td></tr><tr><td>1 МБ</td><td>1024 КБ</td><td>вправо делим на 1024</td><td>размеры больших файлов</td></tr><tr><td>1 ГБ</td><td>1024 МБ</td><td>влево умножаем на 1024</td><td>накопители и большие данные</td></tr></tbody></table></div></article><article class="table-card" data-search="Степени двойки Минимум, который нужно помнить для кодирования, IP и систем счисления."><h3>Степени двойки</h3><p>Минимум, который нужно помнить для кодирования, IP и систем счисления.</p><div class="table-wrap"><table><thead><tr><th>Степень</th><th>Число</th><th>Запомнить</th></tr></thead><tbody><tr><td>2^0</td><td>1</td><td>любой нулевой разряд</td></tr><tr><td>2^1</td><td>2</td><td>два варианта: 0 или 1</td></tr><tr><td>2^2</td><td>4</td><td>00, 01, 10, 11</td></tr><tr><td>2^3</td><td>8</td><td>одна восьмеричная цифра</td></tr><tr><td>2^4</td><td>16</td><td>одна шестнадцатеричная цифра</td></tr><tr><td>2^5</td><td>32</td><td>часто в паролях и масках</td></tr><tr><td>2^6</td><td>64</td><td>половина 128</td></tr><tr><td>2^7</td><td>128</td><td>старший бит байта</td></tr><tr><td>2^8</td><td>256</td><td>количество значений в байте, IP-октет 0..255</td></tr><tr><td>2^10</td><td>1024</td><td>основа КБ/МБ/ГБ</td></tr></tbody></table></div></article><article class="table-card" data-search="Типовые расчёты Как из условия быстро получить число символов, байтов или бит."><h3>Типовые расчёты</h3><p>Как из условия быстро получить число символов, байтов или бит.</p><div class="table-wrap"><table><thead><tr><th>Тип вопроса</th><th>Решение</th><th>Ответ</th></tr></thead><tbody><tr><td>16 байт уменьшения, символ по 16 бит</td><td>16 бит = 2 байта; 16 / 2 = 8 символов</td><td>удалили 8 символов вместе с пробелами/знаками</td></tr><tr><td>Алфавит 33 символа</td><td>2^5 = 32 мало, 2^6 = 64 хватает</td><td>6 бит на символ</td></tr><tr><td>240 символов по 2 байта</td><td>240 × 2 = 480 байт</td><td>480 байт</td></tr><tr><td>3 КБ в байтах</td><td>3 × 1024</td><td>3072 байта</td></tr></tbody></table></div></article></div><div class="step-grid"><article><h3>Лайфхак 1</h3><p>В задачах про текст сначала переведи вес одного символа в байты, если объём дан в байтах.</p></article><article><h3>Лайфхак 2</h3><p>Если спрашивают слово, не забывай про удалённые запятые, пробелы, точки и дефисы.</p></article><article><h3>Лайфхак 3</h3><p>`N = 2^i` читается так: сколько разных символов можно закодировать i битами.</p></article></div></div></details><details class="panel topic-panel" id="oge-number-systems" data-search="огэ системы счисления двоичная восьмеричная шестнадцатеричная перевод вручную python"><summary class="topic-summary"><span>Системы</span><strong>Системы счисления: вручную и на Python</strong></summary><div class="topic-body"><p>Любое число можно перевести через <mark class="key-phrase">десятичную систему</mark>: сначала в 10, потом из 10 куда нужно.</p><p>Для ОГЭ чаще всего нужно сравнить числа в разных системах. Надёжный способ: все перевести в десятичную и выбрать максимум/минимум.</p><div class="table-card-grid"><article class="table-card" data-search="Короткая таблица чисел Сравнение одних и тех же значений в 10, 2, 8 и 16 системах."><h3>Короткая таблица чисел</h3><p>Сравнение одних и тех же значений в 10, 2, 8 и 16 системах.</p><div class="table-wrap"><table><thead><tr><th>10</th><th>2</th><th>8</th><th>16</th><th>Комментарий</th></tr></thead><tbody><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>ноль везде ноль</td></tr><tr><td>1</td><td>1</td><td>1</td><td>1</td><td>один везде один</td></tr><tr><td>2</td><td>10</td><td>2</td><td>2</td><td>в двоичной системе закончились цифры 0 и 1</td></tr><tr><td>7</td><td>111</td><td>7</td><td>7</td><td>максимальная восьмеричная цифра</td></tr><tr><td>8</td><td>1000</td><td>10</td><td>8</td><td>новый разряд в 8-ричной</td></tr><tr><td>10</td><td>1010</td><td>12</td><td>A</td><td>A в 16-ричной значит 10</td></tr><tr><td>15</td><td>1111</td><td>17</td><td>F</td><td>F в 16-ричной значит 15</td></tr><tr><td>16</td><td>10000</td><td>20</td><td>10</td><td>новый разряд в 16-ричной</td></tr></tbody></table></div></article><article class="table-card" data-search="Ручной перевод Как переводить без Python: через степени основания и группировку битов."><h3>Ручной перевод</h3><p>Как переводить без Python: через степени основания и группировку битов.</p><div class="table-wrap"><table><thead><tr><th>Направление</th><th>Ручной способ</th><th>Пример</th></tr></thead><tbody><tr><td>2 → 10</td><td>сложить степени двойки, где стоят единицы</td><td>101101₂ = 32 + 8 + 4 + 1 = 45</td></tr><tr><td>8 → 10</td><td>каждую цифру умножить на степень 8</td><td>57₈ = 5×8 + 7 = 47</td></tr><tr><td>16 → 10</td><td>A=10, B=11, C=12, D=13, E=14, F=15</td><td>2A₁₆ = 2×16 + 10 = 42</td></tr><tr><td>10 → 2</td><td>делить на 2, остатки читать снизу вверх</td><td>45 → 101101₂</td></tr><tr><td>2 → 8</td><td>справа группы по 3 бита</td><td>101101110₂ → 101 101 110 → 556₈</td></tr><tr><td>2 → 16</td><td>справа группы по 4 бита</td><td>101101110₂ → 0001 0110 1110 → 16E₁₆</td></tr></tbody></table></div></article><article class="table-card" data-search="Перевод на Python Команды Python для проверки ответа и быстрого сравнения чисел."><h3>Перевод на Python</h3><p>Команды Python для проверки ответа и быстрого сравнения чисел.</p><div class="table-wrap"><table><thead><tr><th>Что сделать</th><th>Python</th><th>Результат</th></tr></thead><tbody><tr><td>из 2 в 10</td><td><code>int('101101', 2)</code></td><td>45</td></tr><tr><td>из 8 в 10</td><td><code>int('57', 8)</code></td><td>47</td></tr><tr><td>из 16 в 10</td><td><code>int('2A', 16)</code></td><td>42</td></tr><tr><td>из 10 в 2</td><td><code>bin(45)[2:]</code></td><td>101101</td></tr><tr><td>из 10 в 8</td><td><code>oct(45)[2:]</code></td><td>55</td></tr><tr><td>из 10 в 16</td><td><code>hex(45)[2:].upper()</code></td><td>2D</td></tr></tbody></table></div></article></div><pre class="code-panel"><code data-highlight>values = [
+    int(&quot;23&quot;, 16),    # 35
+    int(&quot;32&quot;, 8),     # 26
+    int(&quot;11110&quot;, 2),  # 30
+]
+
+print(max(values))  # 35</code></pre><pre class="code-panel"><code data-highlight># Функция для ручного контроля: перевод из 10 в любую систему от 2 до 16.
+def to_base(n, base):
+    digits = &quot;0123456789ABCDEF&quot;
+    result = &quot;&quot;
+
+    while n &gt; 0:
+        result = digits[n % base] + result
+        n //= base
+
+    return result or &quot;0&quot;
+
+print(to_base(45, 2))   # 101101
+print(to_base(45, 8))   # 55
+print(to_base(45, 16))  # 2D</code></pre><div class="step-grid"><article><h3>Запомнить 8</h3><p>8 = 2^3, поэтому одна восьмеричная цифра равна трём двоичным битам.</p></article><article><h3>Запомнить 16</h3><p>16 = 2^4, поэтому одна шестнадцатеричная цифра равна четырём битам.</p></article><article><h3>A-F</h3><p>В 16-ричной: A=10, B=11, C=12, D=13, E=14, F=15.</p></article><article><h3>Сравнение</h3><p>Не сравнивай записи глазами: 11110₂ выглядит большим, но это всего 30.</p></article></div></div></details><details class="panel topic-panel" id="oge-python-lists" data-search="огэ python пустой список append len max min sorted два наибольших"><summary class="topic-summary"><span>Python</span><strong>ОГЭ: пустой список, append, len, max, min, sorted</strong></summary><div class="topic-body"><p>В ОГЭ Python часто проще решать через <mark class="key-phrase">пустой список</mark>: нашли подходящее — добавили — потом взяли <mark class="key-phrase">len, max, min или sorted</mark>.</p><p>Этот шаблон нужен, когда в условии есть слова: количество, максимум, минимум, два наибольших, сумма подходящих, вывести все подходящие.</p><article class="table-card" data-search="Команды списка Что делает каждая команда и какой тип ответа она обычно даёт."><h3>Команды списка</h3><p>Что делает каждая команда и какой тип ответа она обычно даёт.</p><div class="table-wrap"><table><thead><tr><th>Команда</th><th>Что делает</th><th>Типичный ответ</th></tr></thead><tbody><tr><td><code>values = []</code></td><td>создаёт пустой список</td><td>начало накопления данных</td></tr><tr><td><code>values.append(x)</code></td><td>добавляет элемент в конец</td><td>собрали подходящие числа</td></tr><tr><td><code>len(values)</code></td><td>количество элементов</td><td>сколько чисел/строк подошло</td></tr><tr><td><code>max(values)</code></td><td>максимум</td><td>наибольшее подходящее число</td></tr><tr><td><code>min(values)</code></td><td>минимум</td><td>наименьшее подходящее число</td></tr><tr><td><code>sum(values)</code></td><td>сумма</td><td>сумма баллов/элементов</td></tr><tr><td><code>sorted(values)</code></td><td>новый отсортированный список</td><td>2 наибольших, 3 наименьших</td></tr><tr><td><code>values.sort()</code></td><td>сортирует список на месте</td><td>когда исходный порядок больше не нужен</td></tr></tbody></table></div></article><pre class="code-panel"><code data-highlight># Шаблон: собираем подходящие числа в пустой список.
+good = []
+
+for x in range(1, 100):
+    if x % 7 == 0 and x % 10 == 4:
+        good.append(x)
+
+print(len(good))  # сколько подошло
+print(max(good))  # наибольшее
+print(min(good))  # наименьшее</code></pre><pre class="code-panel"><code data-highlight># Два наибольших числа после сортировки.
+numbers = [17, 4, 91, 28, 91, 13, 60]
+numbers.sort()
+
+print(numbers[-1])  # самое большое
+print(numbers[-2])  # второе по позиции после сортировки
+print(numbers[-2:]) # два наибольших как список</code></pre><pre class="code-panel"><code data-highlight># Если нужны два различных наибольших значения.
+numbers = [17, 4, 91, 28, 91, 13, 60]
+unique_numbers = sorted(set(numbers))
+
+print(unique_numbers[-1])  # 91
+print(unique_numbers[-2])  # 60</code></pre><pre class="code-panel"><code data-highlight># ОГЭ 16: читаем N чисел, собираем подходящие, отвечаем max/min/len.
+n = int(input())
+good = []
+
+for _ in range(n):
+    x = int(input())
+    if 100 &lt;= x &lt;= 999 and x % 5 == 0:
+        good.append(x)
+
+if good:
+    print(len(good), max(good))
+else:
+    print(0, 0)</code></pre><div class="step-grid"><article><h3>Когда нужен `len`</h3><p>Если в вопросе есть «сколько», «количество», «число элементов».</p></article><article><h3>Когда нужен `max`</h3><p>Если в вопросе есть «наибольшее», «максимальное», «самый большой».</p></article><article><h3>Когда нужен `min`</h3><p>Если в вопросе есть «наименьшее», «минимальное», «самый маленький».</p></article><article><h3>Когда нужен `sorted`</h3><p>Если нужно 2-е, 3-е, несколько лучших или порядок по возрастанию/убыванию.</p></article></div></div></details><details class="panel topic-panel" id="oge-excel-manual" data-search="огэ электронные таблицы формулы счётесли суммесли если еслимн граф кратчайший путь ручной способ"><summary class="topic-summary"><span>Без кода</span><strong>Электронные таблицы, графы и ручные способы решения</strong></summary><div class="topic-body"><p>Не всё в ОГЭ надо решать программированием. Если дана <mark class="key-phrase">электронная таблица</mark>, чаще быстрее решить формулами, фильтром или сортировкой.</p><p>Для задания на дороги удобно чертить вертикальные и горизонтальные линии по таблице дорог: строка — откуда идём, столбец — куда идём, в клетке — расстояние. Затем выписываем реальные маршруты и суммируем.</p>
+<div class="diagram-grid">
+  <article class="svg-card" data-search="рисунок биты байты килобайты мегабайты перевод">
+    <h3>Лестница единиц</h3>
+    <svg viewBox="0 0 720 220" role="img" aria-label="Перевод битов, байтов, килобайтов и мегабайтов">
+      <defs>
+        <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 0 L 10 5 L 0 10 z"></path>
+        </marker>
+      </defs>
+      <g class="node-row">
+        <rect x="26" y="78" width="120" height="58" rx="16"></rect><text x="86" y="113">бит</text>
+        <rect x="198" y="78" width="120" height="58" rx="16"></rect><text x="258" y="113">байт</text>
+        <rect x="370" y="78" width="120" height="58" rx="16"></rect><text x="430" y="113">КБ</text>
+        <rect x="542" y="78" width="120" height="58" rx="16"></rect><text x="602" y="113">МБ</text>
+      </g>
+      <g class="edge-row">
+        <path d="M146 91 H198"></path><text x="164" y="76">: 8</text>
+        <path d="M318 91 H370"></path><text x="328" y="76">: 1024</text>
+        <path d="M490 91 H542"></path><text x="500" y="76">: 1024</text>
+        <path d="M198 127 H146"></path><text x="156" y="158">× 8</text>
+        <path d="M370 127 H318"></path><text x="326" y="158">× 1024</text>
+        <path d="M542 127 H490"></path><text x="498" y="158">× 1024</text>
+      </g>
+    </svg>
+    <p>Вправо идём к более крупной единице и делим. Влево идём к более мелкой единице и умножаем.</p>
+  </article>
+  <article class="svg-card" data-search="рисунок кратчайший путь граф дороги огэ">
+    <h3>Кратчайший путь</h3>
+    <svg viewBox="0 0 720 260" role="img" aria-label="Граф кратчайшего пути">
+      <g class="road">
+        <path d="M90 132 L210 62 L342 88 L474 60 L620 132"></path>
+        <path d="M90 132 L226 166 L342 88 L474 174 L620 132"></path>
+        <path class="hot" d="M90 132 L342 88 L474 174 L620 132"></path>
+      </g>
+      <g class="labels">
+        <text x="142" y="82">3</text><text x="272" y="68">3</text><text x="408" y="62">5</text><text x="552" y="96">3</text>
+        <text x="176" y="168">5</text><text x="286" y="132">5</text><text x="400" y="154">2</text><text x="550" y="170">7</text>
+        <text class="sum" x="270" y="232">A-C-D-F: 5 + 5 + 3 = 13</text>
+      </g>
+      <g class="node-row graph-nodes">
+        <circle cx="90" cy="132" r="28"></circle><text x="90" y="139">A</text>
+        <circle cx="210" cy="62" r="28"></circle><text x="210" y="69">B</text>
+        <circle cx="342" cy="88" r="28"></circle><text x="342" y="95">C</text>
+        <circle cx="474" cy="174" r="28"></circle><text x="474" y="181">D</text>
+        <circle cx="474" cy="60" r="28"></circle><text x="474" y="67">E</text>
+        <circle cx="620" cy="132" r="28"></circle><text x="620" y="139">F</text>
+      </g>
+    </svg>
+    <p>Если вершин мало, не программируем: чертим маршруты, подписываем суммы, выбираем минимум.</p>
+  </article>
+  <article class="svg-card" data-search="рисунок пути граф стрелки количество путей">
+    <h3>Количество путей</h3>
+    <svg viewBox="0 0 720 280" role="img" aria-label="Схема подсчета путей в направленном графе">
+      <defs>
+        <marker id="arrow2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+          <path d="M 0 0 L 10 5 L 0 10 z"></path>
+        </marker>
+      </defs>
+      <g class="dag-edges">
+        <path d="M90 140 H210"></path><path d="M90 140 L210 70"></path><path d="M210 70 L350 110"></path>
+        <path d="M210 140 L350 110"></path><path d="M350 110 L490 70"></path><path d="M350 110 L490 160"></path>
+        <path d="M210 70 L490 160"></path><path d="M490 70 L620 130"></path><path d="M490 160 L620 130"></path>
+      </g>
+      <g class="node-row graph-nodes">
+        <circle cx="90" cy="140" r="28"></circle><text x="90" y="147">A=1</text>
+        <circle cx="210" cy="70" r="28"></circle><text x="210" y="77">B=1</text>
+        <circle cx="210" cy="140" r="28"></circle><text x="210" y="147">C=1</text>
+        <circle cx="350" cy="110" r="30"></circle><text x="350" y="117">D=2</text>
+        <circle cx="490" cy="70" r="30"></circle><text x="490" y="77">E=2</text>
+        <circle cx="490" cy="160" r="30"></circle><text x="490" y="167">F=3</text>
+        <circle cx="620" cy="130" r="34"></circle><text x="620" y="137">G=5</text>
+      </g>
+      <text class="sum" x="70" y="242">Правило: в вершине пишем сумму всех чисел, которые в неё входят по стрелкам.</text>
+    </svg>
+    <p>Это не картинка из PDF, а новая схема с тем же экзаменационным приёмом: входящие стрелки складываются.</p>
+  </article>
+  <article class="svg-card" data-search="рисунок круги эйлера поисковые запросы и или">
+    <h3>Круги Эйлера</h3>
+    <svg viewBox="0 0 720 240" role="img" aria-label="Круги Эйлера для поисковых запросов">
+      <circle class="venn-a" cx="300" cy="112" r="82"></circle>
+      <circle class="venn-b" cx="420" cy="112" r="82"></circle>
+      <text x="260" y="112">A</text><text x="454" y="112">B</text><text class="sum" x="314" y="120">A &amp; B</text>
+      <text x="150" y="220">A | B = A + B - A &amp; B</text>
+    </svg>
+    <p>Запрос с `И` — пересечение. Запрос с `ИЛИ` — всё, что попало хотя бы в один круг.</p>
+  </article>
+  <article class="svg-card" data-search="рисунок системы счисления группы битов">
+    <h3>Группировка битов</h3>
+    <svg viewBox="0 0 720 230" role="img" aria-label="Перевод двоичной записи в восьмеричную и шестнадцатеричную">
+      <text class="sum" x="60" y="44">101101110₂</text>
+      <g class="bit-boxes">
+        <rect x="60" y="68" width="96" height="46" rx="10"></rect><text x="108" y="98">101</text>
+        <rect x="170" y="68" width="96" height="46" rx="10"></rect><text x="218" y="98">101</text>
+        <rect x="280" y="68" width="96" height="46" rx="10"></rect><text x="328" y="98">110</text>
+        <text x="410" y="98">= 556₈</text>
+        <rect x="60" y="142" width="122" height="46" rx="10"></rect><text x="121" y="172">0001</text>
+        <rect x="196" y="142" width="122" height="46" rx="10"></rect><text x="257" y="172">0110</text>
+        <rect x="332" y="142" width="122" height="46" rx="10"></rect><text x="393" y="172">1110</text>
+        <text x="488" y="172">= 16E₁₆</text>
+      </g>
+    </svg>
+    <p>Для 8-ричной системы группируем справа по 3 бита, для 16-ричной — по 4 бита.</p>
+  </article>
+</div>
+<aside class="callout"><strong>Важно</strong><p>В кратчайшем пути ответ — это <mark class="key-phrase">минимальная сумма расстояний</mark>, а не количество дорог.</p></aside><div class="table-card-grid"><article class="table-card" data-search="Пример таблицы На этой таблице ниже показано, как работают русские формулы."><h3>Пример таблицы</h3><p>На этой таблице ниже показано, как работают русские формулы.</p><div class="table-wrap"><table><thead><tr><th>A: Фамилия</th><th>B: Класс</th><th>C: Баллы</th><th>D: Сдал</th><th>E: Кружок</th></tr></thead><tbody><tr><td>Иванов</td><td>9А</td><td>14</td><td>да</td><td>робот</td></tr><tr><td>Петров</td><td>9А</td><td>18</td><td>да</td><td>таблицы</td></tr><tr><td>Сидорова</td><td>9Б</td><td>9</td><td>нет</td><td>робот</td></tr><tr><td>Ким</td><td>9Б</td><td>20</td><td>да</td><td>робот</td></tr><tr><td>Орлова</td><td>9А</td><td>12</td><td>да</td><td>графика</td></tr><tr><td>Никитин</td><td>9Б</td><td>7</td><td>нет</td><td>таблицы</td></tr></tbody></table></div></article><article class="table-card" data-search="Русские названия функций Используем русские функции, которые чаще встречаются в русской версии Excel и LibreOffice."><h3>Русские названия функций</h3><p>Используем русские функции, которые чаще встречаются в русской версии Excel и LibreOffice.</p><div class="table-wrap"><table><thead><tr><th>Русская функция</th><th>Что означает</th><th>Как читать вслух</th></tr></thead><tbody><tr><td><code>СУММ</code></td><td>складывает числа в диапазоне</td><td>сумма</td></tr><tr><td><code>СРЗНАЧ</code></td><td>находит среднее арифметическое</td><td>среднее значение</td></tr><tr><td><code>МАКС</code></td><td>находит наибольшее число</td><td>максимум</td></tr><tr><td><code>МИН</code></td><td>находит наименьшее число</td><td>минимум</td></tr><tr><td><code>СЧЁТ</code></td><td>считает числовые клетки</td><td>сколько чисел</td></tr><tr><td><code>СЧЁТЕСЛИ</code></td><td>считает клетки, которые подходят под условие</td><td>счёт если</td></tr><tr><td><code>СУММЕСЛИ</code></td><td>складывает значения только у строк, где выполнено условие</td><td>сумм если</td></tr><tr><td><code>ЕСЛИ</code></td><td>выбирает один из двух вариантов</td><td>если условие, то одно, иначе другое</td></tr><tr><td><code>ЕСЛИМН</code></td><td>проверяет несколько условий по порядку</td><td>если много условий</td></tr></tbody></table></div></article><article class="table-card" data-search="Формулы на примере Что писать в ячейку и какой ответ получится по таблице выше."><h3>Формулы на примере</h3><p>Что писать в ячейку и какой ответ получится по таблице выше.</p><div class="table-wrap"><table><thead><tr><th>Что хотим узнать</th><th>Формула</th><th>Как работает</th><th>Ответ по таблице</th></tr></thead><tbody><tr><td>Сумма баллов</td><td><code>=СУММ(C2:C7)</code></td><td>складывает все баллы из столбца C</td><td>80</td></tr><tr><td>Средний балл</td><td><code>=СРЗНАЧ(C2:C7)</code></td><td>делит сумму баллов на количество чисел</td><td>13,33</td></tr><tr><td>Лучший результат</td><td><code>=МАКС(C2:C7)</code></td><td>ищет самое большое число</td><td>20</td></tr><tr><td>Худший результат</td><td><code>=МИН(C2:C7)</code></td><td>ищет самое маленькое число</td><td>7</td></tr><tr><td>Сколько баллов записано</td><td><code>=СЧЁТ(C2:C7)</code></td><td>считает только числовые клетки</td><td>6</td></tr><tr><td>Сколько учеников сдали</td><td><code>=СЧЁТЕСЛИ(D2:D7;&quot;да&quot;)</code></td><td>считает строки, где в D написано «да»</td><td>4</td></tr><tr><td>Сумма баллов у кружка робот</td><td><code>=СУММЕСЛИ(E2:E7;&quot;робот&quot;;C2:C7)</code></td><td>ищет «робот» в E и складывает баллы из C</td><td>43</td></tr><tr><td>Зачёт по одному ученику</td><td><code>=ЕСЛИ(C2&gt;=15;&quot;зачёт&quot;;&quot;повтор&quot;)</code></td><td>если балл Иванова не меньше 15, пишет «зачёт», иначе «повтор»</td><td>повтор</td></tr><tr><td>Оценка по баллам</td><td><code>=ЕСЛИМН(C3&gt;=17;&quot;5&quot;;C3&gt;=12;&quot;4&quot;;C3&gt;=7;&quot;3&quot;;ИСТИНА;&quot;2&quot;)</code></td><td>проверяет условия сверху вниз; для Петрова 18 баллов</td><td>5</td></tr></tbody></table></div></article><article class="table-card" data-search="Что делать на ОГЭ Когда формула, когда фильтр, когда сортировка или диаграмма."><h3>Что делать на ОГЭ</h3><p>Когда формула, когда фильтр, когда сортировка или диаграмма.</p><div class="table-wrap"><table><thead><tr><th>Что нужно в ОГЭ</th><th>Как сделать в электронной таблице</th><th>Что обычно быстрее</th></tr></thead><tbody><tr><td>Сумма диапазона</td><td>выделить нужные клетки и написать <code>=СУММ(...)</code></td><td>формула</td></tr><tr><td>Максимум/минимум</td><td>использовать <code>=МАКС(...)</code> или <code>=МИН(...)</code></td><td>формула</td></tr><tr><td>Среднее</td><td>использовать <code>=СРЗНАЧ(...)</code></td><td>формула</td></tr><tr><td>Количество по условию</td><td>использовать <code>=СЧЁТЕСЛИ(...)</code></td><td>формула</td></tr><tr><td>Сумма по условию</td><td>использовать <code>=СУММЕСЛИ(...)</code></td><td>формула</td></tr><tr><td>Несколько условий</td><td>использовать фильтр или <code>ЕСЛИМН</code></td><td>зависит от задания</td></tr><tr><td>Фильтр</td><td>оставить только нужные строки</td><td>Данные → Фильтр → выбрать условие</td></tr><tr><td>Сортировка</td><td>найти 2 наибольших/наименьших</td><td>сортировать столбец по убыванию/возрастанию</td></tr><tr><td>Диаграмма</td><td>показать категории</td><td>выделить таблицу → Вставка → Диаграмма</td></tr></tbody></table></div></article><article class="table-card" data-search="Кратчайший путь Ручной способ: выписать маршруты, сложить расстояния, выбрать минимум."><h3>Кратчайший путь</h3><p>Ручной способ: выписать маршруты, сложить расстояния, выбрать минимум.</p><div class="table-wrap"><table><thead><tr><th>Маршрут</th><th>Сумма</th><th>Вывод</th></tr></thead><tbody><tr><td>A-B-C-D-F</td><td>3 + 3 + 5 + 3 = 14</td><td>подходит, но не минимум</td></tr><tr><td>A-B-C-E-F</td><td>3 + 3 + 2 + 7 = 15</td><td>длиннее</td></tr><tr><td>A-C-E-F</td><td>5 + 2 + 7 = 14</td><td>подходит, но не минимум</td></tr><tr><td>A-C-D-F</td><td>5 + 5 + 3 = 13</td><td>кратчайший</td></tr><tr><td>A-F</td><td>15</td><td>есть прямая дорога, но она длиннее 13</td></tr></tbody></table></div></article></div><div class="step-grid"><article><h3>Граф/дороги</h3><p>Если вариантов мало, выпиши все маршруты от старта до финиша и сложи расстояния.</p></article><article><h3>Электронная таблица</h3><p>Если задача про строки, столбцы, суммы, фильтр или диаграмму — открывай таблицу, а не Python.</p></article><article><h3>Пути по стрелкам</h3><p>Идём слева направо: в вершине пишем сумму чисел из всех входящих стрелок.</p></article><article><h3>Поиск текста</h3><p>Если задача про файл с фразой, используй поиск `Ctrl+F`, а не программу.</p></article></div></div></details><details class="panel topic-panel" id="oge-practice" data-search="огэ задачи робот python 16"><summary class="topic-summary"><span>ОГЭ</span><strong>Практические задачи</strong></summary><div class="topic-body"><details class="task" data-search="ОГЭ 16 Сумма чётных чисел Даны 6 целых чисел. Найдите сумму чётных. Завести переменную total. В цикле читать числа. Если число чётное, прибавлять к total. 
+        total = 0
+        for _ in range(6):
+            x = int(input())
+            if x % 2 == 0:
+                total += x
+        print(total)
+         total"><summary><span>ОГЭ 16</span><strong>Сумма чётных чисел</strong></summary><div class="task-body"><div><h3>Условие</h3><p>Даны 6 целых чисел. Найдите сумму чётных.</p></div><div><h3>Ход решения</h3><ul><li>Завести переменную total.</li><li>В цикле читать числа.</li><li>Если число чётное, прибавлять к total.</li></ul></div><pre class="code-panel"><code data-highlight>total = 0
+for _ in range(6):
+    x = int(input())
+    if x % 2 == 0:
+        total += x
+print(total)</code></pre><div class="answer"><span>Ответ</span><strong>total</strong></div></div></details><details class="task" data-search="ОГЭ 16 Количество положительных Даны 8 чисел. Сколько из них больше нуля? Завести счётчик. Проверять каждое число условием x &gt; 0. Увеличивать счётчик. 
+        count = 0
+        for _ in range(8):
+            x = int(input())
+            if x &gt; 0:
+                count += 1
+        print(count)
+         count"><summary><span>ОГЭ 16</span><strong>Количество положительных</strong></summary><div class="task-body"><div><h3>Условие</h3><p>Даны 8 чисел. Сколько из них больше нуля?</p></div><div><h3>Ход решения</h3><ul><li>Завести счётчик.</li><li>Проверять каждое число условием x > 0.</li><li>Увеличивать счётчик.</li></ul></div><pre class="code-panel"><code data-highlight>count = 0
+for _ in range(8):
+    x = int(input())
+    if x &gt; 0:
+        count += 1
+print(count)</code></pre><div class="answer"><span>Ответ</span><strong>count</strong></div></div></details><details class="task" data-search="ОГЭ 16 Максимум среди кратных 7 Даны 10 чисел. Найдите максимальное из чисел, кратных 7. Использовать best = None. Обновлять best только для чисел x % 7 == 0. Печатать best. 
+        best = None
+        for _ in range(10):
+            x = int(input())
+            if x % 7 == 0:
+                if best is None or x &gt; best:
+                    best = x
+        print(best)
+         best"><summary><span>ОГЭ 16</span><strong>Максимум среди кратных 7</strong></summary><div class="task-body"><div><h3>Условие</h3><p>Даны 10 чисел. Найдите максимальное из чисел, кратных 7.</p></div><div><h3>Ход решения</h3><ul><li>Использовать best = None.</li><li>Обновлять best только для чисел x % 7 == 0.</li><li>Печатать best.</li></ul></div><pre class="code-panel"><code data-highlight>best = None
+for _ in range(10):
+    x = int(input())
+    if x % 7 == 0:
+        if best is None or x &gt; best:
+            best = x
+print(best)</code></pre><div class="answer"><span>Ответ</span><strong>best</strong></div></div></details><details class="task" data-search="ОГЭ 15 Маршрут Робота Робот должен пройти вправо, вниз, вниз, вправо. Запишите алгоритм. Перевести маршрут в команды. Не добавлять лишние действия. Записать команды в правильном порядке. 
+        использовать Робот
+        алг
+        нач
+            вправо
+            вниз
+            вниз
+            вправо
+        кон
+         вправо, вниз, вниз, вправо"><summary><span>ОГЭ 15</span><strong>Маршрут Робота</strong></summary><div class="task-body"><div><h3>Условие</h3><p>Робот должен пройти вправо, вниз, вниз, вправо. Запишите алгоритм.</p></div><div><h3>Ход решения</h3><ul><li>Перевести маршрут в команды.</li><li>Не добавлять лишние действия.</li><li>Записать команды в правильном порядке.</li></ul></div><pre class="code-panel"><code data-highlight>использовать Робот
+алг
+нач
+    вправо
+    вниз
+    вниз
+    вправо
+кон</code></pre><div class="answer"><span>Ответ</span><strong>вправо, вниз, вниз, вправо</strong></div></div></details></div></details>
+            <div class="empty" data-empty hidden>Ничего не найдено. Попробуй короче: Python, файл, строки, 24, 16, логика.</div>
+          </main>
+        </body>
+        </html>

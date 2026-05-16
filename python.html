@@ -1,0 +1,142 @@
+        <!doctype html>
+        <html lang="ru">
+        <head>
+          <meta charset="utf-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1">
+          <title>Python для ОГЭ и ЕГЭ</title>
+          <meta name="description" content="Подготовка к ЕГЭ и ОГЭ по информатике: Python, теория, задачи, варианты, словарь.">
+          <link rel="stylesheet" href="styles.css">
+          <script defer src="app.js"></script>
+        </head>
+        <body>
+          <header class="topbar" aria-label="Основное меню">
+            <a class="brand" href="index.html"><span class="brand-mark">И</span><span class="brand-text">Информатика 2026</span></a>
+            <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Закрепить меню"><span></span><span></span><span></span></button>
+            <nav><a class="" href="ege.html"><span class="nav-dot"></span><span class="nav-text">ЕГЭ</span></a><a class="" href="oge.html"><span class="nav-dot"></span><span class="nav-text">ОГЭ</span></a><a class="" href="glossary.html"><span class="nav-dot"></span><span class="nav-text">Словарь</span></a><a class="active" href="python.html"><span class="nav-dot"></span><span class="nav-text">Питон</span></a></nav>
+          </header>
+          <main>
+            <section class="hero">
+              <div>
+                <span class="eyebrow">ЕГЭ + ОГЭ • обновлено 11 мая 2026</span>
+                <h1>Python для ОГЭ и ЕГЭ</h1>
+                <p>Короткие рабочие шаблоны, которые закрывают большинство программных задач.</p>
+              </div>
+              <div class="search-panel" role="search">
+                <label class="search">
+                  <span>Поиск по сайту</span>
+                  <input type="search" data-search-input placeholder="Например: ЕГЭ 24, СЧЁТЕСЛИ, Фано, список, ОГЭ 16">
+                </label>
+                <div class="search-tools" aria-label="Быстрые запросы">
+                  <button type="button" data-search-chip="егэ 24 строки">ЕГЭ 24</button>
+                  <button type="button" data-search-chip="егэ 27 остатки">ЕГЭ 27</button>
+                  <button type="button" data-search-chip="огэ excel таблицы">ОГЭ Excel</button>
+                  <button type="button" data-search-chip="питон список">списки</button>
+                  <button type="button" data-search-clear>очистить</button>
+                </div>
+                <div class="search-status" data-search-status>Введите запрос или нажмите быстрый тег.</div>
+              </div>
+            </section>
+            <section class="panel" data-search="python база экзамен"><div class="section-head"><span>База</span><h2>Python, который нужен для экзамена</h2></div><p>Здесь собраны не абстрактные возможности Python, а именно то, что нужно для ОГЭ и ЕГЭ: прочитать данные, отфильтровать, посчитать, пройти по строке или файлу, написать короткий рабочий алгоритм.</p><p>Каждый блок можно использовать как шаблон: переписать руками, заменить условие, проверить на маленьком примере.</p></section><section class="panel" data-search="python Ввод и вывод База, без которой не начинается ни одна задача на программирование."><div class="section-head"><span>Python</span><h2>Ввод и вывод</h2></div><p>База, без которой не начинается ни одна задача на программирование.</p><pre class="code-panel"><code data-highlight>a = int(input())
+b = int(input())
+print(a + b)
+
+# Несколько чисел в одной строке
+x, y, z = map(int, input().split())
+print(max(x, y, z))</code></pre></section><section class="panel" data-search="python Условия Проверки для чётности, делимости, диапазонов и сложных фильтров."><div class="section-head"><span>Python</span><h2>Условия</h2></div><p>Проверки для чётности, делимости, диапазонов и сложных фильтров.</p><pre class="code-panel"><code data-highlight>x = int(input())
+
+if x % 2 == 0 and x % 5 != 0:
+    print(&quot;подходит&quot;)
+else:
+    print(&quot;не подходит&quot;)</code></pre></section><section class="panel" data-search="python Счётчик, сумма, максимум Три главных шаблона ОГЭ 16 и ЕГЭ 17."><div class="section-head"><span>Python</span><h2>Счётчик, сумма, максимум</h2></div><p>Три главных шаблона ОГЭ 16 и ЕГЭ 17.</p><pre class="code-panel"><code data-highlight>count = 0
+total = 0
+best = None
+
+for _ in range(10):
+    x = int(input())
+    if x % 3 == 0:
+        count += 1
+        total += x
+        if best is None or x &gt; best:
+            best = x
+
+print(count, total, best)</code></pre></section><section class="panel" data-search="python Строки Основа для ЕГЭ 24 и простых задач ОГЭ на символы."><div class="section-head"><span>Python</span><h2>Строки</h2></div><p>Основа для ЕГЭ 24 и простых задач ОГЭ на символы.</p><pre class="code-panel"><code data-highlight>s = input().strip()
+
+digits = 0
+longest_a = 0
+current = 0
+
+for ch in s:
+    if ch.isdigit():
+        digits += 1
+    if ch == &quot;A&quot;:
+        current += 1
+        longest_a = max(longest_a, current)
+    else:
+        current = 0
+
+print(digits, longest_a)</code></pre></section><section class="panel" data-search="python Списки и соседние пары Типичный файл: прочитать числа, пройти по соседним элементам, обновить ответ."><div class="section-head"><span>Python</span><h2>Списки и соседние пары</h2></div><p>Типичный файл: прочитать числа, пройти по соседним элементам, обновить ответ.</p><pre class="code-panel"><code data-highlight>data = [int(line) for line in open(&quot;17.txt&quot;)]
+
+count = 0
+best_sum = -10**18
+
+for i in range(len(data) - 1):
+    x, y = data[i], data[i + 1]
+    if x % 7 == 0 or y % 7 == 0:
+        count += 1
+        best_sum = max(best_sum, x + y)
+
+print(count, best_sum)</code></pre></section><section class="panel" data-search="python Словари и множества Нужны для частот, уникальных значений, быстрых проверок и группировки."><div class="section-head"><span>Python</span><h2>Словари и множества</h2></div><p>Нужны для частот, уникальных значений, быстрых проверок и группировки.</p><pre class="code-panel"><code data-highlight>words = input().split()
+freq = {}
+
+for word in words:
+    freq[word] = freq.get(word, 0) + 1
+
+unique = set(words)
+print(len(unique), freq)</code></pre></section><section class="panel" data-search="python Файлы На экзамене важно не теряться при `open`, чтении первой строки и разном формате данных."><div class="section-head"><span>Python</span><h2>Файлы</h2></div><p>На экзамене важно не теряться при `open`, чтении первой строки и разном формате данных.</p><pre class="code-panel"><code data-highlight>with open(&quot;input.txt&quot;) as f:
+    n = int(f.readline())
+    data = [int(f.readline()) for _ in range(n)]
+
+print(max(data) - min(data))</code></pre></section><section class="panel" data-search="python Делители Шаблон для ЕГЭ 25: перебор только до корня, пары делителей, ранняя остановка."><div class="section-head"><span>Python</span><h2>Делители</h2></div><p>Шаблон для ЕГЭ 25: перебор только до корня, пары делителей, ранняя остановка.</p><pre class="code-panel"><code data-highlight>from math import isqrt
+
+def divisors(n):
+    result = set()
+    for d in range(2, isqrt(n) + 1):
+        if n % d == 0:
+            result.add(d)
+            result.add(n // d)
+    return sorted(result)
+
+for n in range(100000, 100100):
+    ds = divisors(n)
+    if len(ds) == 4:
+        print(n, max(ds))</code></pre></section><section class="panel" data-search="python Рекурсия и игры Готовый каркас для ЕГЭ 19-21."><div class="section-head"><span>Python</span><h2>Рекурсия и игры</h2></div><p>Готовый каркас для ЕГЭ 19-21.</p><pre class="code-panel"><code data-highlight>from functools import lru_cache
+
+@lru_cache(None)
+def game(s):
+    if s &gt;= 65:
+        return 0
+
+    moves = [game(s + 1), game(s * 2)]
+    losing = [m for m in moves if m &lt;= 0]
+
+    if losing:
+        return -max(losing) + 1
+    return -max(moves)
+
+print([s for s in range(1, 65) if game(s) == 2])</code></pre></section><section class="panel" data-search="python Остатки по модулю Главная идея многих задач 27: хранить лучший результат для каждого остатка."><div class="section-head"><span>Python</span><h2>Остатки по модулю</h2></div><p>Главная идея многих задач 27: хранить лучший результат для каждого остатка.</p><pre class="code-panel"><code data-highlight>best = [-10**18] * 17
+answer = -10**18
+
+with open(&quot;27A.txt&quot;) as f:
+    n = int(f.readline())
+    for _ in range(n):
+        x = int(f.readline())
+        r = x % 17
+        need = (-r) % 17
+        answer = max(answer, x + best[need])
+        best[r] = max(best[r], x)
+
+print(answer)</code></pre></section>
+            <div class="empty" data-empty hidden>Ничего не найдено. Попробуй короче: Python, файл, строки, 24, 16, логика.</div>
+          </main>
+        </body>
+        </html>

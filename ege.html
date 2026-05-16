@@ -1,0 +1,681 @@
+        <!doctype html>
+        <html lang="ru">
+        <head>
+          <meta charset="utf-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1">
+          <title>ЕГЭ по информатике</title>
+          <meta name="description" content="Подготовка к ЕГЭ и ОГЭ по информатике: Python, теория, задачи, варианты, словарь.">
+          <link rel="stylesheet" href="styles.css">
+          <script defer src="app.js"></script>
+        </head>
+        <body>
+          <header class="topbar" aria-label="Основное меню">
+            <a class="brand" href="index.html"><span class="brand-mark">И</span><span class="brand-text">Информатика 2026</span></a>
+            <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Закрепить меню"><span></span><span></span><span></span></button>
+            <nav><a class="active" href="ege.html"><span class="nav-dot"></span><span class="nav-text">ЕГЭ</span></a><a class="" href="oge.html"><span class="nav-dot"></span><span class="nav-text">ОГЭ</span></a><a class="" href="glossary.html"><span class="nav-dot"></span><span class="nav-text">Словарь</span></a><a class="" href="python.html"><span class="nav-dot"></span><span class="nav-text">Питон</span></a></nav>
+          </header>
+          <main>
+            <section class="hero">
+              <div>
+                <span class="eyebrow">ЕГЭ + ОГЭ • обновлено 11 мая 2026</span>
+                <h1>ЕГЭ по информатике</h1>
+                <p>Структура, темы и кодовые шаблоны для 11 класса.</p>
+              </div>
+              <div class="search-panel" role="search">
+                <label class="search">
+                  <span>Поиск по сайту</span>
+                  <input type="search" data-search-input placeholder="Например: ЕГЭ 24, СЧЁТЕСЛИ, Фано, список, ОГЭ 16">
+                </label>
+                <div class="search-tools" aria-label="Быстрые запросы">
+                  <button type="button" data-search-chip="егэ 24 строки">ЕГЭ 24</button>
+                  <button type="button" data-search-chip="егэ 27 остатки">ЕГЭ 27</button>
+                  <button type="button" data-search-chip="огэ excel таблицы">ОГЭ Excel</button>
+                  <button type="button" data-search-chip="питон список">списки</button>
+                  <button type="button" data-search-clear>очистить</button>
+                </div>
+                <div class="search-status" data-search-status>Введите запрос или нажмите быстрый тег.</div>
+              </div>
+            </section>
+            <section class="panel" data-search="егэ карта темы номера"><div class="section-head"><span>Карта</span><h2>ЕГЭ: что закрыть</h2></div><p>ЕГЭ требует не просто знания Python, а умения быстро распознать тип задачи. Самые дорогие блоки лучше готовить как набор шаблонов.</p><div class="chapter-nav" aria-label="Навигация внутри главы"><a href="#ege-checklist"><span>маршрут</span><strong>Чек-лист</strong></a><a href="#ege-coding"><span>4/7/11</span><strong>Кодирование</strong></a><a href="#ege-logic-2"><span>логика</span><strong>Задание 2</strong></a><a href="#ege-parameter-15"><span>параметр</span><strong>Задание 15</strong></a><a href="#ege-spreadsheets"><span>3/9/18</span><strong>Таблицы</strong></a><a href="#ege-programming"><span>16-27</span><strong>Программирование</strong></a><a href="#ege-all-fast"><span>база</span><strong>ЕГЭ 1-15</strong></a><a href="#ege-all-code"><span>код</span><strong>ЕГЭ 16-27</strong></a></div><div class="card-grid"><a class="card" href="variants.html" data-search="Вариант ЕГЭ Учебная сборка задач для проверки всей связки тем. контроль"><span>контроль</span><h3>Вариант ЕГЭ</h3><p>Учебная сборка задач для проверки всей связки тем.</p></a><a class="card" href="#ege-pdf-sources" data-search="Исходные PDF Шаблоны, чек-лист, кодирование, таблицы, программирование и банк №2. материалы"><span>материалы</span><h3>Исходные PDF</h3><p>Шаблоны, чек-лист, кодирование, таблицы, программирование и банк №2.</p></a></div><div class="table-card-grid"><article class="table-card" data-search="Карта ЕГЭ Крупные блоки экзамена и что в них тренировать."><h3>Карта ЕГЭ</h3><p>Крупные блоки экзамена и что в них тренировать.</p><div class="table-wrap"><table><thead><tr><th>Блок</th><th>Номера</th><th>Что тренировать</th></tr></thead><tbody><tr><td>Теория и логика</td><td>1, 2, 4, 7, 8, 11, 14, 15</td><td>Формулы, таблицы истинности, Фано, системы счисления.</td></tr><tr><td>Цифровая грамотность</td><td>13, 22</td><td>IP, маски, адрес сети, граф зависимостей процессов.</td></tr><tr><td>Игры</td><td>19-21</td><td>Рекурсия, выигрышные и проигрышные позиции.</td></tr><tr><td>Python и файлы</td><td>17, 24, 25, 26, 27</td><td>Файлы, строки, делители, сортировка, остатки, оптимизация.</td></tr><tr><td>Таблицы и данные</td><td>3, 9, 10, 18</td><td>Базы данных, электронные таблицы, поиск и анализ.</td></tr></tbody></table></div></article></div><div id="ege-pdf-sources"></div><div class="table-card-grid"><article class="table-card" data-search="Что добавлено из PDF Материалы переработаны в короткие карточки: без вставки картинок и без копирования страниц целиком."><h3>Что добавлено из PDF</h3><p>Материалы переработаны в короткие карточки: без вставки картинок и без копирования страниц целиком.</p><div class="table-wrap"><table><thead><tr><th>Источник</th><th>Что взято</th><th>Файл</th></tr></thead><tbody><tr><td>Все шаблоны ЕГЭ 2026</td><td>карта шаблонов по номерам ЕГЭ</td><td><a href="file:///C:/Users/smirn/Downloads/Telegram%20Desktop/%D0%92%D0%A1%D0%95_%D0%A8%D0%90%D0%91%D0%9B%D0%9E%D0%9D%D0%AB_%D0%95%D0%93%D0%AD_2026_%D0%BF%D0%BE_%D0%98%D0%9D%D0%A4%D0%9E%D0%A0%D0%9C%D0%90%D0%A2%D0%98%D0%9A%D0%95_compressed.pdf">открыть PDF</a></td></tr><tr><td>Чек-лист по всем темам ЕГЭ</td><td>маршрут подготовки по уровню баллов</td><td><a href="file:///C:/Users/smirn/Downloads/Telegram%20Desktop/%D0%A7%D0%B5%D0%BA-%D0%BB%D0%B8%D1%81%D1%82%20%D0%BF%D0%BE%20%D0%B2%D1%81%D0%B5%D0%BC%20%D1%82%D0%B5%D0%BC%D0%B0%D0%BC%20%D0%95%D0%93%D0%AD.pdf">открыть PDF</a></td></tr><tr><td>Шаблоны программирования</td><td>готовые Python-паттерны для задач</td><td><a href="file:///C:/Users/smirn/Downloads/Telegram%20Desktop/%D0%A8%D0%90%D0%91%D0%9B%D0%9E%D0%9D%D0%AB%20%D0%9F%D0%A0%D0%9E%D0%93.pdf">открыть PDF</a></td></tr><tr><td>Электронные таблицы для ЕГЭ</td><td>русские формулы, фильтры, ссылки</td><td><a href="file:///C:/Users/smirn/Downloads/Telegram%20Desktop/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5%20%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D1%8B%20%D0%B4%D0%BB%D1%8F%20%D0%95%D0%93%D0%AD%20%281%29.pdf">открыть PDF</a></td></tr><tr><td>Шпаргалка по номеру 15</td><td>параметр A и логика</td><td>файл есть, но 0 байт; текст из него извлечь нельзя</td></tr><tr><td>Все кодирование для ЕГЭ</td><td>Фано, пароль, звук, изображение</td><td><a href="file:///C:/Users/smirn/Downloads/Telegram%20Desktop/%D0%92%D1%81%D0%B5%20%D0%BA%D0%BE%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%B4%D0%BB%D1%8F%20%D0%95%D0%93%D0%AD.pdf">открыть PDF</a></td></tr><tr><td>Все программирование для ЕГЭ</td><td>файлы, списки, строки, циклы</td><td><a href="file:///C:/Users/smirn/Downloads/Telegram%20Desktop/%D0%92%D0%A1%D0%95_%D0%9F%D0%A0%D0%9E%D0%93%D0%A0%D0%90%D0%9C%D0%9C%D0%98%D0%A0%D0%9E%D0%92%D0%90%D0%9D%D0%98%D0%95_%D0%B4%D0%BB%D1%8F_%D0%95%D0%93%D0%AD_%D0%BF%D0%BE_%D0%98%D0%9D%D0%A4%D0%9E%D0%A0%D0%9C%D0%90%D0%A2%D0%98%D0%9A%D0%95_%D0%A3%D0%9C%D0%A1%D0%9A%D0%A3%D0%9B.pdf">открыть PDF</a></td></tr><tr><td>Банк ФИПИ №2 + ответы</td><td>логика и таблицы истинности</td><td><a href="file:///C:/Users/smirn/Downloads/Telegram%20Desktop/%D0%92%D0%A1%D0%95_%E2%84%962_%D0%B8%D0%B7_%D0%91%D0%90%D0%9D%D0%9A%D0%90_%D0%A4%D0%98%D0%9F%D0%98_%2B_%D0%9E%D0%A2%D0%92%D0%95%D0%A2%D0%AB_%D0%95%D0%93%D0%AD_%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0.pdf">открыть PDF</a></td></tr></tbody></table></div></article></div></section><details class="panel topic-panel" id="ege-checklist" data-search="егэ чек лист порог 60 70 80 90 темы подготовка"><summary class="topic-summary"><span>Маршрут</span><strong>Чек-лист по темам и уровню баллов</strong></summary><div class="topic-body"><aside class="callout"><strong>Главная идея</strong><p>Учить ЕГЭ лучше не по порядку страниц, а по <mark class="key-phrase">распознаванию шаблона</mark>: увидел условие, понял номер, достал нужный алгоритм.</p></aside><div class="table-card-grid"><article class="table-card" data-search="Маршрут по баллам Сначала закрывается стабильная база, потом дорогие программные номера."><h3>Маршрут по баллам</h3><p>Сначала закрывается стабильная база, потом дорогие программные номера.</p><div class="table-wrap"><table><thead><tr><th>Цель</th><th>Что закрыть</th><th>Как понять, что тема готова</th></tr></thead><tbody><tr><td>Порог</td><td>1, 3, 4, 6, 7, 8, 10, 11, 12, 13</td><td>решаешь типовые задания без подсказки и не путаешь формулы</td></tr><tr><td>60+</td><td>2, 9, 14, 16, 17, 22, 23</td><td>умеешь написать короткий перебор, рекурсию и обработку файла</td></tr><tr><td>70-80+</td><td>15, 18, 24, 25</td><td>знаешь шаблоны параметра, таблиц, строк и делителей</td></tr><tr><td>90+</td><td>19-21, 26, 27</td><td>видишь состояние игры, жадность, остатки и оптимизацию</td></tr></tbody></table></div></article><article class="table-card" data-search="Карта тем Один и тот же навык встречается в разных номерах, поэтому темы лучше повторять группами."><h3>Карта тем</h3><p>Один и тот же навык встречается в разных номерах, поэтому темы лучше повторять группами.</p><div class="table-wrap"><table><thead><tr><th>Блок</th><th>Номера</th><th>Что держать в голове</th></tr></thead><tbody><tr><td>Логика</td><td>2, 15</td><td>импликация, отрицание, таблица истинности, перебор параметра A</td></tr><tr><td>Кодирование</td><td>4, 7, 11</td><td>Фано, мощность алфавита, биты/байты, звук, пароль</td></tr><tr><td>Системы счисления</td><td>14</td><td>остатки, цифры числа, перевод вручную и через Python</td></tr><tr><td>Таблицы</td><td>3, 9, 18</td><td>диапазоны, абсолютные ссылки, фильтры, русские функции</td></tr><tr><td>Python</td><td>16, 17, 23-27</td><td>списки, файлы, строки, сортировка, словари, остатки</td></tr></tbody></table></div></article></div></div></details><details class="panel topic-panel" id="ege-coding" data-search="егэ кодирование фано звук изображение пароль передача информации 4 7 11"><summary class="topic-summary"><span>Кодирование</span><strong>Формулы и задачи 4, 7, 11</strong></summary><div class="topic-body"><div class="table-card-grid"><article class="table-card" data-search="Кодирование Базовые определения, которые нужны для 4, 7 и 11."><h3>Кодирование</h3><p>Базовые определения, которые нужны для 4, 7 и 11.</p><div class="table-wrap"><table><thead><tr><th>Термин</th><th>Смысл</th><th>Что часто спрашивают</th></tr></thead><tbody><tr><td>Код</td><td>цепочка символов, которой заменили объект</td><td>найти длину сообщения или проверить однозначность</td></tr><tr><td>Декодирование</td><td>восстановление исходного сообщения по коду</td><td>понять, сколько вариантов или какой код подходит</td></tr><tr><td>Условие Фано</td><td>ни одно кодовое слово не является началом другого</td><td>проверить, можно ли декодировать без разделителей</td></tr><tr><td>Мощность алфавита</td><td>сколько разных символов можно использовать</td><td>посчитать бит на символ через степень двойки</td></tr></tbody></table></div></article><article class="table-card" data-search="Формулы Самые частые расчёты из блока кодирования."><h3>Формулы</h3><p>Самые частые расчёты из блока кодирования.</p><div class="table-wrap"><table><thead><tr><th>Ситуация</th><th>Формула</th><th>Комментарий</th></tr></thead><tbody><tr><td>Алфавит</td><td>N <= 2^i</td><td>i - минимальное целое число бит на символ</td></tr><tr><td>Текст</td><td>I = K * i</td><td>K символов, i бит на один символ</td></tr><tr><td>Пароль</td><td>байт = ceil(длина * бит_на_символ / 8)</td><td>потом умножаем на количество пользователей</td></tr><tr><td>Звук</td><td>V = каналы * частота * глубина * время</td><td>получается в битах, дальше делим на 8</td></tr><tr><td>Картинка</td><td>V = ширина * высота * глубина цвета</td><td>если цветов N, глубина = ceil(log2(N))</td></tr><tr><td>Передача</td><td>t = объём / скорость</td><td>единицы должны быть одинаковые: биты с бит/с, байты с байт/с</td></tr></tbody></table></div></article></div><div class="step-grid"><article><h3>№4 Фано</h3><p>Запиши все кодовые слова и проверь, не начинается ли одно слово с другого.</p></article><article><h3>№7 звук/изображение</h3><p>Сначала считаем один файл в битах, затем сравниваем объём, скорость или время.</p></article><article><h3>№11 пароль</h3><p>Ищем бит на символ через степень двойки, округляем байты вверх, умножаем на записи.</p></article></div><pre class="code-panel"><code data-highlight>from math import ceil, log2
+
+def bits_per_symbol(alphabet_size):
+    return ceil(log2(alphabet_size))
+
+alphabet = 33
+password_length = 20
+users = 1000
+
+bits = bits_per_symbol(alphabet) * password_length
+bytes_for_one = ceil(bits / 8)
+print(bytes_for_one * users)</code></pre><pre class="code-panel"><code data-highlight>def has_fano(codes):
+    for i, a in enumerate(codes):
+        for j, b in enumerate(codes):
+            if i != j and b.startswith(a):
+                return False
+    return True
+
+print(has_fano([&quot;0&quot;, &quot;10&quot;, &quot;110&quot;, &quot;111&quot;]))
+print(has_fano([&quot;01&quot;, &quot;011&quot;, &quot;10&quot;]))</code></pre><pre class="code-panel"><code data-highlight>channels = 2          # стерео
+frequency = 48_000    # измерений в секунду
+depth = 16            # бит на измерение
+seconds = 2 * 60
+
+bits = channels * frequency * depth * seconds
+megabytes = bits / 8 / 1024 / 1024
+print(megabytes)</code></pre></div></details><details class="panel topic-panel" id="ege-logic-2" data-search="егэ 2 логика таблица истинности фипи импликация перестановки product permutations"><summary class="topic-summary"><span>№2</span><strong>Логика, таблицы истинности и банк ФИПИ</strong></summary><div class="topic-body"><div class="table-card-grid"><article class="table-card" data-search="Логические операции Эти замены закрывают почти все формулы из задания 2 и 15."><h3>Логические операции</h3><p>Эти замены закрывают почти все формулы из задания 2 и 15.</p><div class="table-wrap"><table><thead><tr><th>Операция</th><th>В Python</th><th>Как читать</th></tr></thead><tbody><tr><td>НЕ A</td><td>not A</td><td>инверсия: было 1, стало 0</td></tr><tr><td>A И B</td><td>A and B</td><td>истина только когда оба истинны</td></tr><tr><td>A ИЛИ B</td><td>A or B</td><td>истина, если истинен хотя бы один</td></tr><tr><td>A -> B</td><td>(not A) or B</td><td>ложь только при A = 1 и B = 0</td></tr><tr><td>A = B</td><td>A == B</td><td>эквивалентность, значения одинаковые</td></tr><tr><td>A != B</td><td>A != B</td><td>значения разные</td></tr></tbody></table></div></article><article class="table-card" data-search="Типовые ситуации №2 По PDF с банком ФИПИ добавлен именно шаблон решения, а не простыня ответов."><h3>Типовые ситуации №2</h3><p>По PDF с банком ФИПИ добавлен именно шаблон решения, а не простыня ответов.</p><div class="table-wrap"><table><thead><tr><th>Тип №2</th><th>Что делать</th><th>Шаблон</th></tr></thead><tbody><tr><td>Полная таблица</td><td>перебрать 0/1 и вывести строки</td><td>product([0, 1], repeat=4)</td></tr><tr><td>Неполная таблица</td><td>перебирать перестановки имён переменных</td><td>permutations('xyzw')</td></tr><tr><td>Нужно найти порядок</td><td>сравнить значения функции с заданными строками</td><td>dict(zip(names, row))</td></tr></tbody></table></div></article></div><pre class="code-panel"><code data-highlight>from itertools import product
+
+def f(x, y, z, w):
+    return ((not y) or z) and (x or w)
+
+print(&quot;x y z w F&quot;)
+for x, y, z, w in product([0, 1], repeat=4):
+    value = int(f(x, y, z, w))
+    if value == 0:
+        print(x, y, z, w, value)</code></pre><pre class="code-panel"><code data-highlight>from itertools import permutations
+
+def f(x, y, z, w):
+    return ((not y) or x) == (w or (not z))
+
+rows = [
+    (0, 0, 0, 1),
+    (0, 0, 1, 1),
+    (0, 1, 1, 0),
+]
+need = [1, 1, 1]
+
+for names in permutations(&quot;xyzw&quot;):
+    values = []
+    for row in rows:
+        args = dict(zip(names, row))
+        values.append(int(f(**args)))
+    if values == need:
+        print(&quot;&quot;.join(names))</code></pre></div></details><details class="panel topic-panel" id="ege-parameter-15" data-search="егэ 15 параметр A логика делимость отрезки перебор"><summary class="topic-summary"><span>№15</span><strong>Параметр A: как не угадывать, а перебирать</strong></summary><div class="topic-body"><aside class="callout"><strong>Почему перебор работает</strong><p>В №15 обычно нужно найти минимальное или максимальное A. Надёжный способ: написать функцию условия и проверить <mark class="key-phrase">все кандидаты A</mark> в цикле.</p></aside><div class="table-card-grid"><article class="table-card" data-search="Перевод условия №15 Сначала формулу надо перевести в понятные булевы функции."><h3>Перевод условия №15</h3><p>Сначала формулу надо перевести в понятные булевы функции.</p><div class="table-wrap"><table><thead><tr><th>Фраза в условии</th><th>Как перевести в Python</th><th>Зачем</th></tr></thead><tbody><tr><td>x делится на A</td><td>x % A == 0</td><td>проверка делимости</td></tr><tr><td>x не делится на A</td><td>x % A != 0</td><td>отрицание делимости</td></tr><tr><td>для любого x</td><td>all(... for x in range(...))</td><td>проверяем все значения из разумного диапазона</td></tr><tr><td>существует x</td><td>any(... for x in range(...))</td><td>достаточно одного подходящего значения</td></tr><tr><td>x принадлежит отрезку</td><td>left <= x <= right</td><td>для задач с отрезками P, Q, A</td></tr></tbody></table></div></article></div><pre class="code-panel"><code data-highlight>def div(x, a):
+    return x % a == 0
+
+def impl(p, q):
+    return (not p) or q
+
+def ok(a):
+    for x in range(1, 1000):
+        formula = impl(div(x, a), (not div(x, 21)) or div(x, 14))
+        if not formula:
+            return False
+    return True
+
+for a in range(1, 1000):
+    if ok(a):
+        print(a)
+        break</code></pre><pre class="code-panel"><code data-highlight>def inside(x, left, right):
+    return left &lt;= x &lt;= right
+
+P = (10, 25)
+Q = (18, 40)
+
+def ok(a_left, a_right):
+    for x in range(1, 60):
+        a = inside(x, a_left, a_right)
+        p = inside(x, *P)
+        q = inside(x, *Q)
+        if not ((p &lt;= a) and (q &lt;= a)):
+            return False
+    return True
+
+best = None
+for left in range(1, 60):
+    for right in range(left, 60):
+        if ok(left, right):
+            length = right - left
+            if best is None or length &lt; best:
+                best = length
+
+print(best)</code></pre></div></details><details class="panel topic-panel" id="ege-spreadsheets" data-search="егэ электронные таблицы впр фильтр абсолютные относительные ссылки 3 9 18"><summary class="topic-summary"><span>Таблицы</span><strong>Электронные таблицы для ЕГЭ: 3, 9, 18</strong></summary><div class="topic-body"><div class="table-card-grid"><article class="table-card" data-search="Русские формулы Английские SUM/COUNTIF не нужны: в русской версии чаще пишутся эти функции."><h3>Русские формулы</h3><p>Английские SUM/COUNTIF не нужны: в русской версии чаще пишутся эти функции.</p><div class="table-wrap"><table><thead><tr><th>Русская функция</th><th>Что делает</th><th>Пример</th></tr></thead><tbody><tr><td>СУММ</td><td>складывает числа</td><td>=СУММ(D2:D7)</td></tr><tr><td>СРЗНАЧ</td><td>находит среднее</td><td>=СРЗНАЧ(D2:D7)</td></tr><tr><td>МАКС</td><td>находит максимум</td><td>=МАКС(D2:D7)</td></tr><tr><td>МИН</td><td>находит минимум</td><td>=МИН(D2:D7)</td></tr><tr><td>СЧЁТ</td><td>считает числовые ячейки</td><td>=СЧЁТ(D2:D7)</td></tr><tr><td>СЧЁТЕСЛИ</td><td>считает ячейки по условию</td><td>=СЧЁТЕСЛИ(F2:F7;"Продажа")</td></tr><tr><td>СУММЕСЛИ</td><td>суммирует только строки по условию</td><td>=СУММЕСЛИ(F2:F7;"Продажа";D2:D7)</td></tr><tr><td>ЕСЛИ</td><td>выбирает одно из двух значений</td><td>=ЕСЛИ(D2>100;"много";"мало")</td></tr><tr><td>ВПР</td><td>ищет значение в справочной таблице</td><td>=ВПР(C2;$H$2:$I$6;2;0)</td></tr></tbody></table></div></article><article class="table-card" data-search="Абсолютные ссылки Главный источник ошибок в таблицах: забыли поставить знак доллара."><h3>Абсолютные ссылки</h3><p>Главный источник ошибок в таблицах: забыли поставить знак доллара.</p><div class="table-wrap"><table><thead><tr><th>Запись</th><th>Что фиксируется</th><th>Когда нужно</th></tr></thead><tbody><tr><td>A1</td><td>ничего</td><td>формулу можно протянуть, и строка/столбец сдвигаются</td></tr><tr><td>$A$1</td><td>столбец и строка</td><td>ссылка на постоянную ячейку</td></tr><tr><td>A$1</td><td>только строка</td><td>копируем вниз, но строка остаётся 1</td></tr><tr><td>$A1</td><td>только столбец</td><td>копируем вправо, но столбец остаётся A</td></tr></tbody></table></div></article><article class="table-card" data-search="Мини-таблица На такой маленькой таблице удобно понять, как работают формулы."><h3>Мини-таблица</h3><p>На такой маленькой таблице удобно понять, как работают формулы.</p><div class="table-wrap"><table><thead><tr><th>A: товар</th><th>B: отдел</th><th>C: цена</th><th>D: сумма</th><th>E: действие</th></tr></thead><tbody><tr><td>мышь</td><td>1</td><td>500</td><td>1500</td><td>Продажа</td></tr><tr><td>клавиатура</td><td>1</td><td>1200</td><td>1200</td><td>Возврат</td></tr><tr><td>монитор</td><td>2</td><td>9000</td><td>18000</td><td>Продажа</td></tr><tr><td>кабель</td><td>2</td><td>250</td><td>1000</td><td>Продажа</td></tr></tbody></table></div></article><article class="table-card" data-search="Что писать в ячейку Формула всегда начинается со знака равно."><h3>Что писать в ячейку</h3><p>Формула всегда начинается со знака равно.</p><div class="table-wrap"><table><thead><tr><th>Что хотим узнать</th><th>Формула</th><th>Ответ по таблице</th></tr></thead><tbody><tr><td>общая сумма</td><td>=СУММ(D2:D5)</td><td>21700</td></tr><tr><td>сколько продаж</td><td>=СЧЁТЕСЛИ(E2:E5;"Продажа")</td><td>3</td></tr><tr><td>сумма продаж</td><td>=СУММЕСЛИ(E2:E5;"Продажа";D2:D5)</td><td>20500</td></tr><tr><td>самая дорогая строка</td><td>=МАКС(D2:D5)</td><td>18000</td></tr></tbody></table></div></article></div></div></details><details class="panel topic-panel" id="ege-programming" data-search="егэ программирование python шаблоны 16 17 23 24 25 26 27 рекурсия файлы строки делители"><summary class="topic-summary"><span>Программирование</span><strong>Шаблоны Python для 16-27</strong></summary><div class="topic-body"><div class="table-card-grid"><article class="table-card" data-search="Программные номера Короткая карта, какой шаблон доставать по условию."><h3>Программные номера</h3><p>Короткая карта, какой шаблон доставать по условию.</p><div class="table-wrap"><table><thead><tr><th>Номер</th><th>Тип задачи</th><th>Главный шаблон</th></tr></thead><tbody><tr><td>16</td><td>рекурсия</td><td>функция + кэш, если много одинаковых вызовов</td></tr><tr><td>17</td><td>числа из файла</td><td>список, соседние пары/тройки, max/min/sum/count</td></tr><tr><td>23</td><td>количество программ</td><td>динамика или рекурсия с memo</td></tr><tr><td>24</td><td>строка</td><td>окно, счётчик серии, split, перебор подстрок</td></tr><tr><td>25</td><td>делители и маски</td><td>isqrt, set делителей, fnmatch</td></tr><tr><td>26</td><td>сортировка</td><td>жадность, группировка, словарь</td></tr><tr><td>27</td><td>большой файл</td><td>не O(n^2), а остатки, префиксы, минимумы/максимумы</td></tr></tbody></table></div></article></div><pre class="code-panel"><code data-highlight># ЕГЭ 17: пустой список, добавление, сортировка, два наибольших
+numbers = []
+for line in open(&quot;17.txt&quot;):
+    numbers.append(int(line))
+
+good = []
+for x in numbers:
+    if x % 3 == 0 and x &gt; 0:
+        good.append(x)
+
+good.sort()
+print(len(good), good[-1], good[-2])</code></pre><pre class="code-panel"><code data-highlight># ЕГЭ 24: самая длинная серия одинаковых символов
+s = open(&quot;24.txt&quot;).read().strip()
+best = 1
+current = 1
+
+for i in range(1, len(s)):
+    if s[i] == s[i - 1]:
+        current += 1
+    else:
+        best = max(best, current)
+        current = 1
+
+best = max(best, current)
+print(best)</code></pre><pre class="code-panel"><code data-highlight># ЕГЭ 23: количество программ из start в finish
+from functools import lru_cache
+
+@lru_cache(None)
+def f(x):
+    if x &gt; 50:
+        return 0
+    if x == 50:
+        return 1
+    return f(x + 2) + f(x * 3)
+
+print(f(2))</code></pre><pre class="code-panel"><code data-highlight># ЕГЭ 27: максимальная сумма пары, кратная 43
+best = [-10**18] * 43
+answer = -10**18
+
+with open(&quot;27A.txt&quot;) as f:
+    n = int(f.readline())
+    for _ in range(n):
+        x = int(f.readline())
+        r = x % 43
+        need = (-r) % 43
+        answer = max(answer, x + best[need])
+        best[r] = max(best[r], x)
+
+print(answer)</code></pre></div></details><details class="panel topic-panel" id="ege-all-fast" data-search="Все быстрые задания ЕГЭ с кодом и объяснением егэ 1 27 код объяснение"><summary class="topic-summary"><span>ЕГЭ 1-15</span><strong>Все быстрые задания ЕГЭ с кодом и объяснением</strong></summary><div class="topic-body"><details class="task master-task" data-search="егэ 1 Объём информации Когда в условии есть символы, пиксели, звук, пароль или размер файла. Любой такой вопрос сводится к одной идее: общий объём равен количеству объектов, умноженному на вес одного объекта. В конце обязательно переводим биты, байты, Кбайты и Мбайты. Путают биты и байты или забывают умножить на 2 для стерео."><summary><span>ЕГЭ 1</span><strong>Объём информации</strong></summary><div class="task-body master-body"><div class="why-grid"><article><h3>Когда это задание</h3><p>Когда в условии есть символы, пиксели, звук, пароль или размер файла.</p></article><article><h3>Почему решаем так</h3><p>Любой такой вопрос сводится к одной идее: общий объём равен количеству объектов, умноженному на вес одного объекта. В конце обязательно переводим биты, байты, Кбайты и Мбайты.</p></article><article><h3>Типичная ошибка</h3><p>Путают биты и байты или забывают умножить на 2 для стерео.</p></article></div><pre class="code-panel"><code data-highlight># Звук: частота * глубина * каналы * время
+frequency = 48000
+depth = 16
+channels = 2
+seconds = 120
+
+bits = frequency * depth * channels * seconds
+bytes_count = bits // 8
+print(bytes_count)</code></pre></div></details><details class="task master-task" data-search="егэ 2 Логика и таблицы истинности Когда нужно подобрать наборы переменных или восстановить столбцы таблицы. Переменных обычно мало, поэтому полный перебор 0 и 1 надёжнее ручных догадок. Импликация `A -&gt; B` заменяется на `not A or B`. Пишут `=&gt;` или `→` в Python. В Python такого оператора нет."><summary><span>ЕГЭ 2</span><strong>Логика и таблицы истинности</strong></summary><div class="task-body master-body"><div class="why-grid"><article><h3>Когда это задание</h3><p>Когда нужно подобрать наборы переменных или восстановить столбцы таблицы.</p></article><article><h3>Почему решаем так</h3><p>Переменных обычно мало, поэтому полный перебор 0 и 1 надёжнее ручных догадок. Импликация `A -> B` заменяется на `not A or B`.</p></article><article><h3>Типичная ошибка</h3><p>Пишут `=>` или `→` в Python. В Python такого оператора нет.</p></article></div><pre class="code-panel"><code data-highlight>from itertools import product
+
+for x, y, z, w in product([0, 1], repeat=4):
+    f = ((not x) or y) and (z == w)
+    if f:
+        print(x, y, z, w)</code></pre></div></details><details class="task master-task" data-search="егэ 3 Базы данных и таблицы Когда дан фрагмент базы, таблицы или связи между объектами. Задача обычно проверяет фильтрацию строк и связь по ключу: сначала отбираем нужные записи, затем считаем или суммируем. Считают строки без учёта связи между таблицами."><summary><span>ЕГЭ 3</span><strong>Базы данных и таблицы</strong></summary><div class="task-body master-body"><div class="why-grid"><article><h3>Когда это задание</h3><p>Когда дан фрагмент базы, таблицы или связи между объектами.</p></article><article><h3>Почему решаем так</h3><p>Задача обычно проверяет фильтрацию строк и связь по ключу: сначала отбираем нужные записи, затем считаем или суммируем.</p></article><article><h3>Типичная ошибка</h3><p>Считают строки без учёта связи между таблицами.</p></article></div><pre class="code-panel"><code data-highlight>pupils = [
+    {&quot;id&quot;: 1, &quot;class&quot;: &quot;11A&quot;},
+    {&quot;id&quot;: 2, &quot;class&quot;: &quot;11B&quot;},
+]
+results = [
+    {&quot;pupil_id&quot;: 1, &quot;subject&quot;: &quot;Информатика&quot;, &quot;score&quot;: 88},
+    {&quot;pupil_id&quot;: 2, &quot;subject&quot;: &quot;Информатика&quot;, &quot;score&quot;: 71},
+]
+
+class_by_id = {p[&quot;id&quot;]: p[&quot;class&quot;] for p in pupils}
+answer = [r for r in results if class_by_id[r[&quot;pupil_id&quot;]] == &quot;11A&quot;]
+print(answer)</code></pre></div></details><details class="task master-task" data-search="егэ 4 Кодирование и условие Фано Когда надо выбрать код, чтобы сообщение однозначно декодировалось. Условие Фано означает: ни один код не должен быть началом другого. Поэтому проверяем все пары кодов на префикс. Проверяют только новый код, но забывают, что старый код тоже не должен быть его началом."><summary><span>ЕГЭ 4</span><strong>Кодирование и условие Фано</strong></summary><div class="task-body master-body"><div class="why-grid"><article><h3>Когда это задание</h3><p>Когда надо выбрать код, чтобы сообщение однозначно декодировалось.</p></article><article><h3>Почему решаем так</h3><p>Условие Фано означает: ни один код не должен быть началом другого. Поэтому проверяем все пары кодов на префикс.</p></article><article><h3>Типичная ошибка</h3><p>Проверяют только новый код, но забывают, что старый код тоже не должен быть его началом.</p></article></div><pre class="code-panel"><code data-highlight>def fano(codes):
+    for a in codes:
+        for b in codes:
+            if a != b and b.startswith(a):
+                return False
+    return True
+
+base = [&quot;0&quot;, &quot;10&quot;, &quot;110&quot;]
+for candidate in [&quot;111&quot;, &quot;101&quot;, &quot;1000&quot;]:
+    if fano(base + [candidate]):
+        print(candidate)
+        break</code></pre></div></details><details class="task master-task" data-search="егэ 5 Алгоритм обработки числа Когда число переводят в двоичную систему, дописывают разряды и получают R. Удобно оформить преобразование отдельной функцией `task(n)`, а затем перебрать N до первого подходящего результата. Печатают R, хотя в задании часто спрашивают исходное N."><summary><span>ЕГЭ 5</span><strong>Алгоритм обработки числа</strong></summary><div class="task-body master-body"><div class="why-grid"><article><h3>Когда это задание</h3><p>Когда число переводят в двоичную систему, дописывают разряды и получают R.</p></article><article><h3>Почему решаем так</h3><p>Удобно оформить преобразование отдельной функцией `task(n)`, а затем перебрать N до первого подходящего результата.</p></article><article><h3>Типичная ошибка</h3><p>Печатают R, хотя в задании часто спрашивают исходное N.</p></article></div><pre class="code-panel"><code data-highlight>def task(n):
+    s = bin(n)[2:]
+    s += s[-1]
+    s += str(sum(map(int, s)) % 2)
+    return int(s, 2)
+
+for n in range(1, 10000):
+    r = task(n)
+    if r &gt; 97:
+        print(n, r)
+        break</code></pre></div></details><details class="task master-task" data-search="егэ 6 Исполнитель Черепаха Когда дана программа рисования и нужно посчитать точки внутри фигуры. Код с `turtle` нужен для проверки рисунка, но смысл в масштабе: увеличиваем фигуру, затем перебираем узлы сетки. Считают точки на глаз по маленькому рисунку и ошибаются на границе."><summary><span>ЕГЭ 6</span><strong>Исполнитель Черепаха</strong></summary><div class="task-body master-body"><div class="why-grid"><article><h3>Когда это задание</h3><p>Когда дана программа рисования и нужно посчитать точки внутри фигуры.</p></article><article><h3>Почему решаем так</h3><p>Код с `turtle` нужен для проверки рисунка, но смысл в масштабе: увеличиваем фигуру, затем перебираем узлы сетки.</p></article><article><h3>Типичная ошибка</h3><p>Считают точки на глаз по маленькому рисунку и ошибаются на границе.</p></article></div><pre class="code-panel"><code data-highlight>import turtle
+
+t = turtle.Pen()
+t.speed(0)
+k = 30
+
+for _ in range(3):
+    t.forward(111 * k)
+    t.right(120)
+
+canvas = turtle.getcanvas()
+count = 0
+for x in range(-200 * k, 200 * k, k):
+    for y in range(-200 * k, 200 * k, k):
+        if canvas.find_overlapping(x, y, x, y):
+            count += 1
+print(count)</code></pre></div></details><details class="task master-task" data-search="егэ 7 Передача данных и формулы Когда спрашивают скорость, время, объём или размер после сжатия. Три величины связаны формулой `объём = скорость * время`. Важно привести единицы к одному виду. Делят или умножают на 8 в неправильную сторону."><summary><span>ЕГЭ 7</span><strong>Передача данных и формулы</strong></summary><div class="task-body master-body"><div class="why-grid"><article><h3>Когда это задание</h3><p>Когда спрашивают скорость, время, объём или размер после сжатия.</p></article><article><h3>Почему решаем так</h3><p>Три величины связаны формулой `объём = скорость * время`. Важно привести единицы к одному виду.</p></article><article><h3>Типичная ошибка</h3><p>Делят или умножают на 8 в неправильную сторону.</p></article></div><pre class="code-panel"><code data-highlight># Скорость 256 Кбит/с, время 2 минуты. Найти объём в Кбайтах.
+speed_kbit = 256
+seconds = 2 * 60
+kbits = speed_kbit * seconds
+kbytes = kbits // 8
+print(kbytes)</code></pre></div></details><details class="task master-task" data-search="егэ 8 Комбинаторика слов Когда надо посчитать слова по алфавиту, с повторами или без повторов. `product` нужен для слов с повторами, `permutations` — без повторов. Потом просто фильтруем слова по условию. Используют `permutations`, когда повторы разрешены."><summary><span>ЕГЭ 8</span><strong>Комбинаторика слов</strong></summary><div class="task-body master-body"><div class="why-grid"><article><h3>Когда это задание</h3><p>Когда надо посчитать слова по алфавиту, с повторами или без повторов.</p></article><article><h3>Почему решаем так</h3><p>`product` нужен для слов с повторами, `permutations` — без повторов. Потом просто фильтруем слова по условию.</p></article><article><h3>Типичная ошибка</h3><p>Используют `permutations`, когда повторы разрешены.</p></article></div><pre class="code-panel"><code data-highlight>from itertools import product, permutations
+
+count = 0
+for letters in product(&quot;ШКОЛА&quot;, repeat=3):
+    word = &quot;&quot;.join(letters)
+    if word.count(&quot;К&quot;) == 1:
+        count += 1
+print(count)
+
+count = 0
+for letters in permutations(&quot;ШКОЛА&quot;, r=3):
+    word = &quot;&quot;.join(letters)
+    if word.count(&quot;К&quot;) == 1:
+        count += 1
+print(count)</code></pre></div></details><details class="task master-task" data-search="егэ 9 Электронные таблицы и строки файла Когда дана таблица чисел и нужно найти строки по признакам. Каждая строка проверяется отдельно: сортируем, ищем повторы, выделяем уникальные, потом применяем условие. Проверяют только наличие повтора, но не проверяют остальные числа."><summary><span>ЕГЭ 9</span><strong>Электронные таблицы и строки файла</strong></summary><div class="task-body master-body"><div class="why-grid"><article><h3>Когда это задание</h3><p>Когда дана таблица чисел и нужно найти строки по признакам.</p></article><article><h3>Почему решаем так</h3><p>Каждая строка проверяется отдельно: сортируем, ищем повторы, выделяем уникальные, потом применяем условие.</p></article><article><h3>Типичная ошибка</h3><p>Проверяют только наличие повтора, но не проверяют остальные числа.</p></article></div><pre class="code-panel"><code data-highlight>count = 0
+with open(&quot;9.txt&quot;) as f:
+    for line in f:
+        nums = list(map(int, line.split()))
+        repeated = [x for x in nums if nums.count(x) &gt; 1]
+        unique = [x for x in nums if nums.count(x) == 1]
+
+        if len(repeated) == 2 and all(x % 2 for x in repeated) and all(x % 2 == 0 for x in unique):
+            count += 1
+
+print(count)</code></pre></div></details><details class="task master-task" data-search="егэ 10 Поиск в текстовом документе Когда нужно найти слово, фразу или количество в `.odt/.txt`. На экзамене это чаще решается поиском в редакторе. В Python тот же принцип: читаем текст и считаем вхождения. Не приводят текст к одному регистру и теряют совпадения."><summary><span>ЕГЭ 10</span><strong>Поиск в текстовом документе</strong></summary><div class="task-body master-body"><div class="why-grid"><article><h3>Когда это задание</h3><p>Когда нужно найти слово, фразу или количество в `.odt/.txt`.</p></article><article><h3>Почему решаем так</h3><p>На экзамене это чаще решается поиском в редакторе. В Python тот же принцип: читаем текст и считаем вхождения.</p></article><article><h3>Типичная ошибка</h3><p>Не приводят текст к одному регистру и теряют совпадения.</p></article></div><pre class="code-panel"><code data-highlight>text = open(&quot;10.txt&quot;, encoding=&quot;utf-8&quot;).read().lower()
+phrase = &quot;информатика&quot;
+print(text.count(phrase))</code></pre></div></details><details class="task master-task" data-search="егэ 11 Пароли и идентификаторы Когда нужно определить минимальное число бит на символ и общий объём хранения. Если алфавит мощности N, то на символ нужно минимальное i, где `2**i &gt;= N`. Округляют вниз, хотя нужно брать минимальное целое число бит с запасом."><summary><span>ЕГЭ 11</span><strong>Пароли и идентификаторы</strong></summary><div class="task-body master-body"><div class="why-grid"><article><h3>Когда это задание</h3><p>Когда нужно определить минимальное число бит на символ и общий объём хранения.</p></article><article><h3>Почему решаем так</h3><p>Если алфавит мощности N, то на символ нужно минимальное i, где `2**i >= N`.</p></article><article><h3>Типичная ошибка</h3><p>Округляют вниз, хотя нужно брать минимальное целое число бит с запасом.</p></article></div><pre class="code-panel"><code data-highlight>from math import ceil, log2
+
+alphabet = 26 + 10
+chars = 12
+users = 100
+
+bits_per_char = ceil(log2(alphabet))
+bytes_per_password = ceil(bits_per_char * chars / 8)
+total = bytes_per_password * users
+print(total)</code></pre></div></details><details class="task master-task" data-search="егэ 12 Редактор строк Когда дана программа `ПОКА нашлось ... заменить ...`. Прямое моделирование безопасно, если строка не огромная. Важно повторять замену ровно по правилу условия. Используют `replace` без третьего аргумента и заменяют сразу все вхождения."><summary><span>ЕГЭ 12</span><strong>Редактор строк</strong></summary><div class="task-body master-body"><div class="why-grid"><article><h3>Когда это задание</h3><p>Когда дана программа `ПОКА нашлось ... заменить ...`.</p></article><article><h3>Почему решаем так</h3><p>Прямое моделирование безопасно, если строка не огромная. Важно повторять замену ровно по правилу условия.</p></article><article><h3>Типичная ошибка</h3><p>Используют `replace` без третьего аргумента и заменяют сразу все вхождения.</p></article></div><pre class="code-panel"><code data-highlight>s = &quot;8&quot; * 100
+
+while &quot;888&quot; in s or &quot;77&quot; in s:
+    if &quot;888&quot; in s:
+        s = s.replace(&quot;888&quot;, &quot;7&quot;, 1)
+    else:
+        s = s.replace(&quot;77&quot;, &quot;8&quot;, 1)
+
+print(s)</code></pre></div></details><details class="task master-task" data-search="егэ 13 IP-адреса и маски Когда дана маска, адрес сети, количество узлов или условие по битам. Модуль `ipaddress` сам правильно применяет маску. `strict=False` нужен, если в условии дан адрес узла, а не адрес сети. Забывают `strict=False`, и программа падает на адресе узла."><summary><span>ЕГЭ 13</span><strong>IP-адреса и маски</strong></summary><div class="task-body master-body"><div class="why-grid"><article><h3>Когда это задание</h3><p>Когда дана маска, адрес сети, количество узлов или условие по битам.</p></article><article><h3>Почему решаем так</h3><p>Модуль `ipaddress` сам правильно применяет маску. `strict=False` нужен, если в условии дан адрес узла, а не адрес сети.</p></article><article><h3>Типичная ошибка</h3><p>Забывают `strict=False`, и программа падает на адресе узла.</p></article></div><pre class="code-panel"><code data-highlight>from ipaddress import ip_network
+
+net = ip_network(&quot;167.128.120.83/255.255.255.224&quot;, strict=False)
+print(net.network_address)
+print(net.broadcast_address)
+print(net[-2])
+
+count = 0
+for ip in net:
+    bits = bin(int(ip))[2:].zfill(32)
+    if bits[:16].count(&quot;1&quot;) &lt; bits[16:].count(&quot;1&quot;):
+        count += 1
+print(count)</code></pre></div></details><details class="task master-task" data-search="егэ 14 Системы счисления Когда есть большое выражение со степенями и нужно посчитать цифры записи. Python быстро считает большие числа, а функция перевода в основание позволяет анализировать цифры. Путают `^` и `**`: в Python степень пишется только через `**`."><summary><span>ЕГЭ 14</span><strong>Системы счисления</strong></summary><div class="task-body master-body"><div class="why-grid"><article><h3>Когда это задание</h3><p>Когда есть большое выражение со степенями и нужно посчитать цифры записи.</p></article><article><h3>Почему решаем так</h3><p>Python быстро считает большие числа, а функция перевода в основание позволяет анализировать цифры.</p></article><article><h3>Типичная ошибка</h3><p>Путают `^` и `**`: в Python степень пишется только через `**`.</p></article></div><pre class="code-panel"><code data-highlight>def to_base(n, base):
+    if n == 0:
+        return &quot;0&quot;
+    result = []
+    while n:
+        result.append(str(n % base))
+        n //= base
+    return &quot;&quot;.join(reversed(result))
+
+value = 3 * 5103**2020 + 3 * 729**2021 - 2 * 243**2022
+s = to_base(value, 9)
+print(s.count(&quot;0&quot;))</code></pre></div></details><details class="task master-task" data-search="егэ 15 Логика с параметром A Когда нужно найти минимальное или максимальное A, при котором формула истинна для всех x. Перебираем A и проверяем все x из разумного диапазона. Если нашёлся x, который ломает формулу, A не подходит. Проверяют несколько x вручную и делают вывод для всех x."><summary><span>ЕГЭ 15</span><strong>Логика с параметром A</strong></summary><div class="task-body master-body"><div class="why-grid"><article><h3>Когда это задание</h3><p>Когда нужно найти минимальное или максимальное A, при котором формула истинна для всех x.</p></article><article><h3>Почему решаем так</h3><p>Перебираем A и проверяем все x из разумного диапазона. Если нашёлся x, который ломает формулу, A не подходит.</p></article><article><h3>Типичная ошибка</h3><p>Проверяют несколько x вручную и делают вывод для всех x.</p></article></div><pre class="code-panel"><code data-highlight>def div(x, a):
+    return x % a == 0
+
+for a in range(1, 1000):
+    ok = True
+    for x in range(1, 1000):
+        f = div(x, a) &lt;= (div(x, 6) or not div(x, 9))
+        if not f:
+            ok = False
+            break
+    if ok:
+        print(a)
+        break</code></pre></div></details></div></details><details class="panel topic-panel" id="ege-all-code" data-search="Программирование, таблицы, процессы и строки егэ 1 27 код объяснение"><summary class="topic-summary"><span>ЕГЭ 16-18, 22-24</span><strong>Программирование, таблицы, процессы и строки</strong></summary><div class="topic-body"><details class="task master-task" data-search="егэ 16 Рекурсия Когда задана функция F(n), иногда две функции F и G. Если значения повторяются, кэш резко ускоряет решение. Если формула идёт от предыдущего значения, можно считать списком. Запускают глубокую рекурсию без кэша и получают зависание или RecursionError."><summary><span>ЕГЭ 16</span><strong>Рекурсия</strong></summary><div class="task-body master-body"><div class="why-grid"><article><h3>Когда это задание</h3><p>Когда задана функция F(n), иногда две функции F и G.</p></article><article><h3>Почему решаем так</h3><p>Если значения повторяются, кэш резко ускоряет решение. Если формула идёт от предыдущего значения, можно считать списком.</p></article><article><h3>Типичная ошибка</h3><p>Запускают глубокую рекурсию без кэша и получают зависание или RecursionError.</p></article></div><pre class="code-panel"><code data-highlight>from functools import lru_cache
+import sys
+
+sys.setrecursionlimit(100000)
+
+@lru_cache(None)
+def f(n):
+    if n &lt; 6:
+        return n
+    return f(n - 2) / 3 + 6 * n
+
+for i in range(1, 2500):
+    f(i)
+
+print((f(2234) + 3 * f(2232)) // f(2230))</code></pre></div></details><details class="task master-task" data-search="егэ 17 Файл с числами Когда нужно обработать пары, тройки, максимум по признаку или количество подходящих фрагментов. Числа читаем в список, затем двигаем окно нужной длины. Отдельные опорные значения считаем заранее. Берут `str(x)` для отрицательных чисел и случайно считают минус как символ."><summary><span>ЕГЭ 17</span><strong>Файл с числами</strong></summary><div class="task-body master-body"><div class="why-grid"><article><h3>Когда это задание</h3><p>Когда нужно обработать пары, тройки, максимум по признаку или количество подходящих фрагментов.</p></article><article><h3>Почему решаем так</h3><p>Числа читаем в список, затем двигаем окно нужной длины. Отдельные опорные значения считаем заранее.</p></article><article><h3>Типичная ошибка</h3><p>Берут `str(x)` для отрицательных чисел и случайно считают минус как символ.</p></article></div><pre class="code-panel"><code data-highlight>data = [int(x) for x in open(&quot;17.txt&quot;)]
+max_13 = max(x for x in data if abs(x) % 100 == 13)
+results = []
+
+for i in range(len(data) - 2):
+    triple = data[i:i + 3]
+    five_digit = sum(1 for x in triple if len(str(abs(x))) == 5)
+    if five_digit == 2 and sum(triple) &lt;= max_13:
+        results.append(sum(triple))
+
+print(len(results), max(results))</code></pre></div></details><details class="task master-task" data-search="егэ 18 Динамика в таблице Когда робот идёт по таблице и нужно найти максимальную или минимальную сумму. В каждую клетку приходит лучший результат из разрешённых предыдущих клеток плюс значение текущей клетки. Путают направление движения и берут значения не из тех соседних клеток."><summary><span>ЕГЭ 18</span><strong>Динамика в таблице</strong></summary><div class="task-body master-body"><div class="why-grid"><article><h3>Когда это задание</h3><p>Когда робот идёт по таблице и нужно найти максимальную или минимальную сумму.</p></article><article><h3>Почему решаем так</h3><p>В каждую клетку приходит лучший результат из разрешённых предыдущих клеток плюс значение текущей клетки.</p></article><article><h3>Типичная ошибка</h3><p>Путают направление движения и берут значения не из тех соседних клеток.</p></article></div><pre class="code-panel"><code data-highlight>grid = [
+    [3, 4, 1],
+    [2, 8, 5],
+    [7, 1, 6],
+]
+
+rows = len(grid)
+cols = len(grid[0])
+dp = [[-10**18] * cols for _ in range(rows)]
+dp[0][0] = grid[0][0]
+
+for r in range(rows):
+    for c in range(cols):
+        if r == 0 and c == 0:
+            continue
+        best = -10**18
+        if r &gt; 0:
+            best = max(best, dp[r - 1][c])
+        if c &gt; 0:
+            best = max(best, dp[r][c - 1])
+        dp[r][c] = best + grid[r][c]
+
+print(dp[-1][-1])</code></pre></div></details><details class="task master-task" data-search="егэ 22 Параллельные процессы Когда процессы имеют длительность и зависимости. Время завершения процесса равно его длительности плюс максимум времени завершения всех процессов, от которых он зависит. Складывают все длительности подряд, хотя независимые процессы идут параллельно."><summary><span>ЕГЭ 22</span><strong>Параллельные процессы</strong></summary><div class="task-body master-body"><div class="why-grid"><article><h3>Когда это задание</h3><p>Когда процессы имеют длительность и зависимости.</p></article><article><h3>Почему решаем так</h3><p>Время завершения процесса равно его длительности плюс максимум времени завершения всех процессов, от которых он зависит.</p></article><article><h3>Типичная ошибка</h3><p>Складывают все длительности подряд, хотя независимые процессы идут параллельно.</p></article></div><pre class="code-panel"><code data-highlight>duration = {&quot;A&quot;: 3, &quot;B&quot;: 5, &quot;C&quot;: 4, &quot;D&quot;: 7, &quot;E&quot;: 2}
+deps = {&quot;A&quot;: [], &quot;B&quot;: [&quot;A&quot;], &quot;C&quot;: [&quot;A&quot;], &quot;D&quot;: [&quot;B&quot;], &quot;E&quot;: [&quot;C&quot;, &quot;D&quot;]}
+
+finish = {}
+for process in [&quot;A&quot;, &quot;B&quot;, &quot;C&quot;, &quot;D&quot;, &quot;E&quot;]:
+    start = max((finish[d] for d in deps[process]), default=0)
+    finish[process] = start + duration[process]
+
+print(max(finish.values()))</code></pre></div></details><details class="task master-task" data-search="егэ 23 Количество программ исполнителя Когда нужно посчитать количество путей из числа A в число B. Каждая команда даёт ветку рекурсии. Если пришли в цель, это один способ; если ушли мимо, это ноль способов. Не учитывают запрещённое число или обязательную промежуточную точку."><summary><span>ЕГЭ 23</span><strong>Количество программ исполнителя</strong></summary><div class="task-body master-body"><div class="why-grid"><article><h3>Когда это задание</h3><p>Когда нужно посчитать количество путей из числа A в число B.</p></article><article><h3>Почему решаем так</h3><p>Каждая команда даёт ветку рекурсии. Если пришли в цель, это один способ; если ушли мимо, это ноль способов.</p></article><article><h3>Типичная ошибка</h3><p>Не учитывают запрещённое число или обязательную промежуточную точку.</p></article></div><pre class="code-panel"><code data-highlight>from functools import lru_cache
+
+@lru_cache(None)
+def rec(start, end):
+    if start &gt; end or start == 6:
+        return 0
+    if start == end:
+        return 1
+    return rec(start + 2, end) + rec(start * 2, end)
+
+print(rec(2, 20))</code></pre></div></details><details class="task master-task" data-search="егэ 24 Строки Когда нужно найти максимальную или минимальную длину фрагмента строки. Если есть запрещённый разделитель, помогает `split`. Если условие сложное, надёжнее скользящее окно или индексы нужных символов. При `split` забывают, что разделитель мог частично входить в максимальный ответ."><summary><span>ЕГЭ 24</span><strong>Строки</strong></summary><div class="task-body master-body"><div class="why-grid"><article><h3>Когда это задание</h3><p>Когда нужно найти максимальную или минимальную длину фрагмента строки.</p></article><article><h3>Почему решаем так</h3><p>Если есть запрещённый разделитель, помогает `split`. Если условие сложное, надёжнее скользящее окно или индексы нужных символов.</p></article><article><h3>Типичная ошибка</h3><p>При `split` забывают, что разделитель мог частично входить в максимальный ответ.</p></article></div><pre class="code-panel"><code data-highlight>s = open(&quot;24.txt&quot;).read().strip()
+
+# Минимальная подстрока, содержащая 310 букв K
+positions = [i for i, ch in enumerate(s) if ch == &quot;K&quot;]
+best = 10**18
+
+for i in range(309, len(positions)):
+    best = min(best, positions[i] - positions[i - 309] + 1)
+
+print(best)</code></pre></div></details></div></details><details class="panel topic-panel" id="ege-all-hard" data-search="Игры, делители, жадность и большие данные егэ 1 27 код объяснение"><summary class="topic-summary"><span>ЕГЭ 19-21, 25-27</span><strong>Игры, делители, жадность и большие данные</strong></summary><div class="topic-body"><details class="task master-task" data-search="егэ 19-21 Игры двух игроков Когда есть кучи камней и ходы вида `+1`, `*2`, `+S`. Позиция выигрышная, если есть ход в проигрышную позицию соперника. Рекурсия с кэшем автоматически строит дерево игры. Считают только первый ход и забывают, что соперник тоже играет оптимально."><summary><span>ЕГЭ 19-21</span><strong>Игры двух игроков</strong></summary><div class="task-body master-body"><div class="why-grid"><article><h3>Когда это задание</h3><p>Когда есть кучи камней и ходы вида `+1`, `*2`, `+S`.</p></article><article><h3>Почему решаем так</h3><p>Позиция выигрышная, если есть ход в проигрышную позицию соперника. Рекурсия с кэшем автоматически строит дерево игры.</p></article><article><h3>Типичная ошибка</h3><p>Считают только первый ход и забывают, что соперник тоже играет оптимально.</p></article></div><pre class="code-panel"><code data-highlight>from functools import lru_cache
+
+@lru_cache(None)
+def game(s):
+    if s &gt;= 65:
+        return 0
+
+    moves = [game(s + 1), game(s * 2)]
+    losing = [move for move in moves if move &lt;= 0]
+
+    if losing:
+        return -max(losing) + 1
+    return -max(moves)
+
+print([s for s in range(1, 65) if game(s) == 2])</code></pre></div></details><details class="task master-task" data-search="егэ 25 Маски чисел и делители Когда есть шаблон числа с `*` и `?` или нужно искать делители. Для маски используем `fnmatch`, а если число должно делиться на D, перебираем сразу с шагом D. Перебирают все числа подряд, хотя можно идти сразу по кратным."><summary><span>ЕГЭ 25</span><strong>Маски чисел и делители</strong></summary><div class="task-body master-body"><div class="why-grid"><article><h3>Когда это задание</h3><p>Когда есть шаблон числа с `*` и `?` или нужно искать делители.</p></article><article><h3>Почему решаем так</h3><p>Для маски используем `fnmatch`, а если число должно делиться на D, перебираем сразу с шагом D.</p></article><article><h3>Типичная ошибка</h3><p>Перебирают все числа подряд, хотя можно идти сразу по кратным.</p></article></div><pre class="code-panel"><code data-highlight>from fnmatch import fnmatch
+
+for x in range(42, 10**9 + 1, 42):
+    if fnmatch(str(x), &quot;12345?7?8&quot;):
+        print(x, x // 42)</code></pre></div></details><details class="task master-task" data-search="егэ 26 Сортировка и жадность Когда нужно выбрать максимум объектов при ограничении или оптимизировать набор. Сортировка превращает хаос в управляемый выбор. Для архива сначала берём максимум маленьких файлов, потом улучшаем последний выбранный. Постоянно считают `sum(chosen)` внутри цикла и получают медленное решение."><summary><span>ЕГЭ 26</span><strong>Сортировка и жадность</strong></summary><div class="task-body master-body"><div class="why-grid"><article><h3>Когда это задание</h3><p>Когда нужно выбрать максимум объектов при ограничении или оптимизировать набор.</p></article><article><h3>Почему решаем так</h3><p>Сортировка превращает хаос в управляемый выбор. Для архива сначала берём максимум маленьких файлов, потом улучшаем последний выбранный.</p></article><article><h3>Типичная ошибка</h3><p>Постоянно считают `sum(chosen)` внутри цикла и получают медленное решение.</p></article></div><pre class="code-panel"><code data-highlight>with open(&quot;26.txt&quot;) as f:
+    capacity, n = map(int, f.readline().split())
+    files = sorted(int(line) for line in f)
+
+chosen = []
+total = 0
+i = 0
+
+while i &lt; n and total + files[i] &lt;= capacity:
+    total += files[i]
+    chosen.append(files[i])
+    i += 1
+
+for j in range(i, n):
+    if total - chosen[-1] + files[j] &lt;= capacity:
+        total = total - chosen[-1] + files[j]
+        chosen[-1] = files[j]
+
+print(len(chosen), chosen[-1])</code></pre></div></details><details class="task master-task" data-search="егэ 27 Большие данные Когда полный перебор пар или отрезков слишком долгий. Нужно хранить не все прошлые элементы, а только лучшую информацию по классу: остатку, минимуму, максимуму, группе или интервалу. Пишут двойной цикл по всем парам и получают решение, которое не проходит большой файл."><summary><span>ЕГЭ 27</span><strong>Большие данные</strong></summary><div class="task-body master-body"><div class="why-grid"><article><h3>Когда это задание</h3><p>Когда полный перебор пар или отрезков слишком долгий.</p></article><article><h3>Почему решаем так</h3><p>Нужно хранить не все прошлые элементы, а только лучшую информацию по классу: остатку, минимуму, максимуму, группе или интервалу.</p></article><article><h3>Типичная ошибка</h3><p>Пишут двойной цикл по всем парам и получают решение, которое не проходит большой файл.</p></article></div><pre class="code-panel"><code data-highlight># Максимальная сумма пары, кратная 17
+best = [-10**18] * 17
+answer = -10**18
+
+with open(&quot;27A.txt&quot;) as f:
+    n = int(f.readline())
+    for _ in range(n):
+        x = int(f.readline())
+        r = x % 17
+        need = (-r) % 17
+        answer = max(answer, x + best[need])
+        best[r] = max(best[r], x)
+
+print(answer)</code></pre></div></details></div></details><details class="panel topic-panel" id="ege-extra-practice" data-search="егэ задачи код 17 24 25 26 27"><summary class="topic-summary"><span>Практика</span><strong>Дополнительные конкретные задачи</strong></summary><div class="topic-body"><details class="task" data-search="ЕГЭ 17 Соседние пары В файле записаны целые числа. Найдите количество соседних пар, где хотя бы одно число делится на 7, и максимальную сумму такой пары. Прочитать все числа в список. Перебирать индексы от 0 до len(data)-2. Проверять пару и обновлять счётчик с максимумом. 
+        data = [int(line) for line in open(&quot;17.txt&quot;)]
+        count = 0
+        best = -10**18
+
+        for i in range(len(data) - 1):
+            x, y = data[i], data[i + 1]
+            if x % 7 == 0 or y % 7 == 0:
+                count += 1
+                best = max(best, x + y)
+
+        print(count, best)
+         Программа выводит два числа: количество пар и максимальную сумму."><summary><span>ЕГЭ 17</span><strong>Соседние пары</strong></summary><div class="task-body"><div><h3>Условие</h3><p>В файле записаны целые числа. Найдите количество соседних пар, где хотя бы одно число делится на 7, и максимальную сумму такой пары.</p></div><div><h3>Ход решения</h3><ul><li>Прочитать все числа в список.</li><li>Перебирать индексы от 0 до len(data)-2.</li><li>Проверять пару и обновлять счётчик с максимумом.</li></ul></div><pre class="code-panel"><code data-highlight>data = [int(line) for line in open(&quot;17.txt&quot;)]
+count = 0
+best = -10**18
+
+for i in range(len(data) - 1):
+    x, y = data[i], data[i + 1]
+    if x % 7 == 0 or y % 7 == 0:
+        count += 1
+        best = max(best, x + y)
+
+print(count, best)</code></pre><div class="answer"><span>Ответ</span><strong>Программа выводит два числа: количество пар и максимальную сумму.</strong></div></div></details><details class="task" data-search="ЕГЭ 24 Строка без двух подряд Q Найдите длину самой длинной подстроки, в которой нет двух подряд идущих символов Q. Держать левую границу допустимого окна. Если встретили QQ, перенести левую границу. На каждом шаге обновлять максимум длины. 
+        s = open(&quot;24.txt&quot;).read().strip()
+        left = 0
+        best = 0
+
+        for right in range(len(s)):
+            if right &gt; 0 and s[right - 1] == &quot;Q&quot; and s[right] == &quot;Q&quot;:
+                left = right
+            best = max(best, right - left + 1)
+
+        print(best)
+         best"><summary><span>ЕГЭ 24</span><strong>Строка без двух подряд Q</strong></summary><div class="task-body"><div><h3>Условие</h3><p>Найдите длину самой длинной подстроки, в которой нет двух подряд идущих символов Q.</p></div><div><h3>Ход решения</h3><ul><li>Держать левую границу допустимого окна.</li><li>Если встретили QQ, перенести левую границу.</li><li>На каждом шаге обновлять максимум длины.</li></ul></div><pre class="code-panel"><code data-highlight>s = open(&quot;24.txt&quot;).read().strip()
+left = 0
+best = 0
+
+for right in range(len(s)):
+    if right &gt; 0 and s[right - 1] == &quot;Q&quot; and s[right] == &quot;Q&quot;:
+        left = right
+    best = max(best, right - left + 1)
+
+print(best)</code></pre><div class="answer"><span>Ответ</span><strong>best</strong></div></div></details><details class="task" data-search="ЕГЭ 25 Числа с четырьмя внутренними делителями В диапазоне [120000; 120300] найдите числа, у которых ровно 4 делителя, не считая 1 и самого числа. Перебирать делители до корня. Добавлять оба делителя пары. Печатать число, если внутренних делителей ровно четыре. 
+        from math import isqrt
+
+        for n in range(120000, 120301):
+            divs = set()
+            for d in range(2, isqrt(n) + 1):
+                if n % d == 0:
+                    divs.add(d)
+                    divs.add(n // d)
+            if len(divs) == 4:
+                print(n, max(divs))
+         Все подходящие числа и максимальный делитель."><summary><span>ЕГЭ 25</span><strong>Числа с четырьмя внутренними делителями</strong></summary><div class="task-body"><div><h3>Условие</h3><p>В диапазоне [120000; 120300] найдите числа, у которых ровно 4 делителя, не считая 1 и самого числа.</p></div><div><h3>Ход решения</h3><ul><li>Перебирать делители до корня.</li><li>Добавлять оба делителя пары.</li><li>Печатать число, если внутренних делителей ровно четыре.</li></ul></div><pre class="code-panel"><code data-highlight>from math import isqrt
+
+for n in range(120000, 120301):
+    divs = set()
+    for d in range(2, isqrt(n) + 1):
+        if n % d == 0:
+            divs.add(d)
+            divs.add(n // d)
+    if len(divs) == 4:
+        print(n, max(divs))</code></pre><div class="answer"><span>Ответ</span><strong>Все подходящие числа и максимальный делитель.</strong></div></div></details><details class="task" data-search="ЕГЭ 26 Архив файлов Нужно поместить максимум файлов в архив объёма S, а среди таких наборов максимизировать размер самого большого выбранного файла. Отсортировать файлы по размеру. Жадно набрать максимум маленьких. Попробовать заменить самый большой выбранный файл на более крупный. 
+        with open(&quot;26.txt&quot;) as f:
+            s, n = map(int, f.readline().split())
+            files = sorted(int(line) for line in f)
+
+        chosen = []
+        total = 0
+        i = 0
+
+        while i &lt; n and total + files[i] &lt;= s:
+            total += files[i]
+            chosen.append(files[i])
+            i += 1
+
+        for j in range(i, n):
+            if total - chosen[-1] + files[j] &lt;= s:
+                total = total - chosen[-1] + files[j]
+                chosen[-1] = files[j]
+
+        print(len(chosen), chosen[-1])
+         Количество файлов и максимальный размер файла."><summary><span>ЕГЭ 26</span><strong>Архив файлов</strong></summary><div class="task-body"><div><h3>Условие</h3><p>Нужно поместить максимум файлов в архив объёма S, а среди таких наборов максимизировать размер самого большого выбранного файла.</p></div><div><h3>Ход решения</h3><ul><li>Отсортировать файлы по размеру.</li><li>Жадно набрать максимум маленьких.</li><li>Попробовать заменить самый большой выбранный файл на более крупный.</li></ul></div><pre class="code-panel"><code data-highlight>with open(&quot;26.txt&quot;) as f:
+    s, n = map(int, f.readline().split())
+    files = sorted(int(line) for line in f)
+
+chosen = []
+total = 0
+i = 0
+
+while i &lt; n and total + files[i] &lt;= s:
+    total += files[i]
+    chosen.append(files[i])
+    i += 1
+
+for j in range(i, n):
+    if total - chosen[-1] + files[j] &lt;= s:
+        total = total - chosen[-1] + files[j]
+        chosen[-1] = files[j]
+
+print(len(chosen), chosen[-1])</code></pre><div class="answer"><span>Ответ</span><strong>Количество файлов и максимальный размер файла.</strong></div></div></details><details class="task" data-search="ЕГЭ 27 Пара с суммой, кратной 17 Найдите максимальную сумму двух чисел, которая делится на 17. Для каждого остатка хранить максимальное число. Для x искать остаток-партнёр. Обновлять ответ и таблицу остатков. 
+        with open(&quot;27A.txt&quot;) as f:
+            n = int(f.readline())
+            best = [-10**18] * 17
+            ans = -10**18
+
+            for _ in range(n):
+                x = int(f.readline())
+                r = x % 17
+                need = (-r) % 17
+                ans = max(ans, x + best[need])
+                best[r] = max(best[r], x)
+
+        print(ans)
+         ans"><summary><span>ЕГЭ 27</span><strong>Пара с суммой, кратной 17</strong></summary><div class="task-body"><div><h3>Условие</h3><p>Найдите максимальную сумму двух чисел, которая делится на 17.</p></div><div><h3>Ход решения</h3><ul><li>Для каждого остатка хранить максимальное число.</li><li>Для x искать остаток-партнёр.</li><li>Обновлять ответ и таблицу остатков.</li></ul></div><pre class="code-panel"><code data-highlight>with open(&quot;27A.txt&quot;) as f:
+    n = int(f.readline())
+    best = [-10**18] * 17
+    ans = -10**18
+
+    for _ in range(n):
+        x = int(f.readline())
+        r = x % 17
+        need = (-r) % 17
+        ans = max(ans, x + best[need])
+        best[r] = max(best[r], x)
+
+print(ans)</code></pre><div class="answer"><span>Ответ</span><strong>ans</strong></div></div></details><details class="task" data-search="ЕГЭ 2 Неполная таблица истинности Даны строки таблицы без подписанных столбцов. Нужно определить порядок переменных x, y, z, w. Записать функцию. Перебирать все перестановки имён переменных. Сравнить значения функции с нужными строками. 
+        from itertools import permutations
+
+        def f(x, y, z, w):
+            return ((x or y) and (not z)) &lt;= w
+
+        rows = [(0, 1, 0, 1), (1, 0, 0, 1), (1, 1, 0, 1)]
+
+        for names in permutations(&quot;xyzw&quot;):
+            ok = True
+            for row in rows:
+                args = dict(zip(names, row))
+                if int(f(**args)) != 1:
+                    ok = False
+            if ok:
+                print(&quot;&quot;.join(names))
+         порядок переменных, который напечатает программа"><summary><span>ЕГЭ 2</span><strong>Неполная таблица истинности</strong></summary><div class="task-body"><div><h3>Условие</h3><p>Даны строки таблицы без подписанных столбцов. Нужно определить порядок переменных x, y, z, w.</p></div><div><h3>Ход решения</h3><ul><li>Записать функцию.</li><li>Перебирать все перестановки имён переменных.</li><li>Сравнить значения функции с нужными строками.</li></ul></div><pre class="code-panel"><code data-highlight>from itertools import permutations
+
+def f(x, y, z, w):
+    return ((x or y) and (not z)) &lt;= w
+
+rows = [(0, 1, 0, 1), (1, 0, 0, 1), (1, 1, 0, 1)]
+
+for names in permutations(&quot;xyzw&quot;):
+    ok = True
+    for row in rows:
+        args = dict(zip(names, row))
+        if int(f(**args)) != 1:
+            ok = False
+    if ok:
+        print(&quot;&quot;.join(names))</code></pre><div class="answer"><span>Ответ</span><strong>порядок переменных, который напечатает программа</strong></div></div></details><details class="task" data-search="ЕГЭ 7 Стереозапись и объём файла Стерео 48 кГц, 16 бит, 3 минуты. Найдите примерный объём в мегабайтах. Стерео значит 2 канала. Умножить каналы, частоту, глубину и время. Перевести биты в мегабайты. 
+        channels = 2
+        frequency = 48_000
+        depth = 16
+        seconds = 3 * 60
+
+        bits = channels * frequency * depth * seconds
+        print(bits / 8 / 1024 / 1024)
+         около 32.96 Мбайт"><summary><span>ЕГЭ 7</span><strong>Стереозапись и объём файла</strong></summary><div class="task-body"><div><h3>Условие</h3><p>Стерео 48 кГц, 16 бит, 3 минуты. Найдите примерный объём в мегабайтах.</p></div><div><h3>Ход решения</h3><ul><li>Стерео значит 2 канала.</li><li>Умножить каналы, частоту, глубину и время.</li><li>Перевести биты в мегабайты.</li></ul></div><pre class="code-panel"><code data-highlight>channels = 2
+frequency = 48_000
+depth = 16
+seconds = 3 * 60
+
+bits = channels * frequency * depth * seconds
+print(bits / 8 / 1024 / 1024)</code></pre><div class="answer"><span>Ответ</span><strong>около 32.96 Мбайт</strong></div></div></details><details class="task" data-search="ЕГЭ 15 Минимальный параметр A Найдите минимальное A, при котором формула истинна для всех натуральных x. Сделать функции div и impl. Написать проверку ok(A). Перебирать A от меньшего к большему. 
+        def div(x, a):
+            return x % a == 0
+
+        def impl(p, q):
+            return (not p) or q
+
+        def ok(a):
+            for x in range(1, 1000):
+                if not impl(div(x, a), div(x, 6) or not div(x, 10)):
+                    return False
+            return True
+
+        for a in range(1, 1000):
+            if ok(a):
+                print(a)
+                break
+         минимальное A"><summary><span>ЕГЭ 15</span><strong>Минимальный параметр A</strong></summary><div class="task-body"><div><h3>Условие</h3><p>Найдите минимальное A, при котором формула истинна для всех натуральных x.</p></div><div><h3>Ход решения</h3><ul><li>Сделать функции div и impl.</li><li>Написать проверку ok(A).</li><li>Перебирать A от меньшего к большему.</li></ul></div><pre class="code-panel"><code data-highlight>def div(x, a):
+    return x % a == 0
+
+def impl(p, q):
+    return (not p) or q
+
+def ok(a):
+    for x in range(1, 1000):
+        if not impl(div(x, a), div(x, 6) or not div(x, 10)):
+            return False
+    return True
+
+for a in range(1, 1000):
+    if ok(a):
+        print(a)
+        break</code></pre><div class="answer"><span>Ответ</span><strong>минимальное A</strong></div></div></details><details class="task" data-search="ЕГЭ 24 Длина фрагмента без запрещённой пары В строке нужно найти самый длинный фрагмент, где нет пары символов AB. Держать левую границу окна. Если встретили AB, перенести границу после A. Обновлять максимум длины. 
+        s = open(&quot;24.txt&quot;).read().strip()
+        left = 0
+        best = 0
+
+        for right in range(len(s)):
+            if right &gt; 0 and s[right - 1:right + 1] == &quot;AB&quot;:
+                left = right
+            best = max(best, right - left + 1)
+
+        print(best)
+         best"><summary><span>ЕГЭ 24</span><strong>Длина фрагмента без запрещённой пары</strong></summary><div class="task-body"><div><h3>Условие</h3><p>В строке нужно найти самый длинный фрагмент, где нет пары символов AB.</p></div><div><h3>Ход решения</h3><ul><li>Держать левую границу окна.</li><li>Если встретили AB, перенести границу после A.</li><li>Обновлять максимум длины.</li></ul></div><pre class="code-panel"><code data-highlight>s = open(&quot;24.txt&quot;).read().strip()
+left = 0
+best = 0
+
+for right in range(len(s)):
+    if right &gt; 0 and s[right - 1:right + 1] == &quot;AB&quot;:
+        left = right
+    best = max(best, right - left + 1)
+
+print(best)</code></pre><div class="answer"><span>Ответ</span><strong>best</strong></div></div></details><details class="task" data-search="ЕГЭ 25 Маска числа и деление Найдите числа, подходящие под маску 12*45? и делящиеся на 37. Перебирать сразу кратные 37. Проверять строку через fnmatch. Печатать число и частное. 
+        from fnmatch import fnmatch
+
+        for x in range(37, 10**8, 37):
+            if fnmatch(str(x), &quot;12*45?&quot;):
+                print(x, x // 37)
+         все строки, которые напечатает программа"><summary><span>ЕГЭ 25</span><strong>Маска числа и деление</strong></summary><div class="task-body"><div><h3>Условие</h3><p>Найдите числа, подходящие под маску 12*45? и делящиеся на 37.</p></div><div><h3>Ход решения</h3><ul><li>Перебирать сразу кратные 37.</li><li>Проверять строку через fnmatch.</li><li>Печатать число и частное.</li></ul></div><pre class="code-panel"><code data-highlight>from fnmatch import fnmatch
+
+for x in range(37, 10**8, 37):
+    if fnmatch(str(x), &quot;12*45?&quot;):
+        print(x, x // 37)</code></pre><div class="answer"><span>Ответ</span><strong>все строки, которые напечатает программа</strong></div></div></details></div></details>
+            <div class="empty" data-empty hidden>Ничего не найдено. Попробуй короче: Python, файл, строки, 24, 16, логика.</div>
+          </main>
+        </body>
+        </html>
